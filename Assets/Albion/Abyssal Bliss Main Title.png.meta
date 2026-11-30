@@ -1,0 +1,213 @@
+fileFormatVersion: 2
+guid: 183459083d96d05409b0837bb34bc14f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6551012750335767158
+    second: Abyssal Bliss Main Title_0
+  - first:
+      213: 7615382270978569441
+    second: Abyssal Bliss Main Title_1
+  - first:
+      213: -8895644753665005369
+    second: Abyssal Bliss Main Title_2
+  - first:
+      213: -5608062567403165708
+    second: Abyssal Bliss Main Title_3
+  - first:
+      213: -3030064958966921321
+    second: Abyssal Bliss Main Title_4
+  - first:
+      213: -201494510301980611
+    second: Abyssal Bliss Main Title_5
+  - first:
+      213: 2330193938072659898
+    second: Abyssal Bliss Main Title_6
+  - first:
+      213: 7281017894670060788
+    second: Abyssal Bliss Main Title_7
+  - first:
+      213: -6563932964479931585
+    second: Abyssal Bliss Main Title_8
+  - first:
+      213: -5573286333676863687
+    second: Abyssal Bliss Main Title_9
+  - first:
+      213: 8071418348018556306
+    second: Abyssal Bliss Main Title_10
+  - first:
+      213: 4393239766004991807
+    second: Abyssal Bliss Main Title_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Abyssal Bliss Main Title_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 1507
+        height: 1479
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3709d17a4ce7fc30800000000000000
+      internalID: 4393239766004991807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a128337e436f61742ae2dd7f3a5fe64b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Abyssal Bliss Main Title_0: -6551012750335767158
+      Abyssal Bliss Main Title_1: 7615382270978569441
+      Abyssal Bliss Main Title_10: 8071418348018556306
+      Abyssal Bliss Main Title_11: 4393239766004991807
+      Abyssal Bliss Main Title_2: -8895644753665005369
+      Abyssal Bliss Main Title_3: -5608062567403165708
+      Abyssal Bliss Main Title_4: -3030064958966921321
+      Abyssal Bliss Main Title_5: -201494510301980611
+      Abyssal Bliss Main Title_6: 2330193938072659898
+      Abyssal Bliss Main Title_7: 7281017894670060788
+      Abyssal Bliss Main Title_8: -6563932964479931585
+      Abyssal Bliss Main Title_9: -5573286333676863687
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

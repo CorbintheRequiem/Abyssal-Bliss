@@ -14,6 +14,5 @@ public class ButtonActions : MonoBehaviour
     public void Quit()
     {
         Application.Quit();
-        Debug.Log("yo");
     }
 }
