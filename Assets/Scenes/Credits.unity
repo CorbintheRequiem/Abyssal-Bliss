@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Albion\nComposer  \nSound Design\nArtist"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -400,8 +400,8 @@ MonoBehaviour:
 
     Programmer'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -543,8 +543,8 @@ MonoBehaviour:
 
     Sound Designer'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -680,7 +680,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 2
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -690,8 +690,8 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 0}
-    m_PressedSprite: {fileID: 0}
+    m_HighlightedSprite: {fileID: -673531966389103874, guid: 9e91bc9a3587b244f8dcb87285dc1290, type: 3}
+    m_PressedSprite: {fileID: 6856312963674649617, guid: ec6fb27596b94a24fac4ff0280044009, type: 3}
     m_SelectedSprite: {fileID: 0}
     m_DisabledSprite: {fileID: 0}
   m_AnimationTriggers:
@@ -737,8 +737,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -4178086055367262384, guid: c78d0914169f7184b83420051e14d82a, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -869,15 +869,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Return
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 0df79b99f36ed0646b2b018363fe6a98, type: 2}
-  m_sharedMaterial: {fileID: 3329140051033325632, guid: 0df79b99f36ed0646b2b018363fe6a98, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 4a9e5819ee35dc346a1060137824a01f, type: 2}
+  m_sharedMaterial: {fileID: -4852959881293543652, guid: 4a9e5819ee35dc346a1060137824a01f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -894,10 +894,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
+  m_fontSize: 30
   m_fontSizeBase: 24
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 16
@@ -1010,8 +1010,8 @@ MonoBehaviour:
 
     Character Artist'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1153,8 +1153,8 @@ MonoBehaviour:
 
     BG Artist'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1427,8 +1427,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Rowan\nProgrammer \nVoice Actor"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1766,8 +1766,8 @@ MonoBehaviour:
 
     Programmer'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
-  m_sharedMaterial: {fileID: -1885821958360237908, guid: 3b55357cd93da8b4aa9423a86fc2370e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
+  m_sharedMaterial: {fileID: 4252410077086006049, guid: aa1ae617a6aa5d247baa6c48b80edce6, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
