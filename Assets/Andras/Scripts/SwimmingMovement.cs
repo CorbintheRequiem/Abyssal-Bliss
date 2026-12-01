@@ -12,7 +12,7 @@ public class SwimmingMovement : MonoBehaviour
     public float speed;
     private float currentSpeed;
 
-    private Vector2 movement;
+    public Vector2 movement;
     private Vector2 smoothMovement;
     private Vector2 smoothVelocity;
     [SerializeField] private float accelerationTime;

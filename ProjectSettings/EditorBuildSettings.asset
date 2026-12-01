@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Andras/Test Scenes/Inside Base.unity
     guid: 3fe088a4daa56c74f8b15c525abaa466
+  - enabled: 1
+    path: Assets/Andras/Test Scenes/AndrasWaterTestScene.unity
+    guid: 4258703534849254cbd65fa3ee310a27
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
