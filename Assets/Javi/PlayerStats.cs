@@ -25,4 +25,16 @@ public class PlayerStats : MonoBehaviour
         currentHealth = maxHealth;
         currentOxy = maxOxy;  
     }
+
+    private void Update()
+    {
+        if (currentHealth <= 0)
+            Destroy(gameObject);
+
+        if (currentHealth > maxHealth)
+            currentHealth = maxHealth;
+
+        if (currentOxy > maxOxy)
+            currentOxy = maxOxy;
+    }
 }
