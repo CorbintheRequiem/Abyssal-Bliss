@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using Unity.VisualScripting;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 [System.Serializable]
@@ -64,34 +66,49 @@ public class GenerateGrid : MonoBehaviour
     public PipeArray2D allPipes;
     public bool generated = false;
 
+    // Checking Variables
+    private bool right = true;
+    private bool left = true;
+    private bool up = true;
+    private bool down = true;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
         GameObject[] gridlist = { Grid1, Grid2, Grid3, Grid4 };
         GameObject[][] pipeList = { pipe1, pipe2, pipe3, pipe4, pipe5, pipe6, pipe7, pipe8, pipe9, pipe10 };
-        Debug.Log(pipeList);
         allPipes = new(pipeList);
         grids = gridlist;
-        StartCoroutine(wait(0.05f));
+        
 
         // USE THIS ONE allPipes.pipeArrays[0].pipes.Add(RandomStart());
+    }
+    void Start()
+    {
+        Generate();
     }
 
     // Update is called once per frame
     void Update()
     {
-        for (int i = 0; i > 10; i++)
+        if (generated)
         {
-            allPipes.pipeArrays[i].pipes[0].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
-            Debug.Log("Working");
+            for (int i = 0; i < 10; i++)
+            {
+                allPipes.pipeArrays[i].pipes[0].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
+            }
         }
     }
 
     // Generates a random spawn point and begins the pipe
     public GameObject RandomStart()
     {
-        startingCorner = grids[Random.Range(0,4)];
-        ss = startingCorner.GetComponent<BorderChecker>().tilesList[Random.Range(1, 17)];
+        startingCorner = grids[Random.Range(0, grids.Length)];
+
+        if (startingCorner.TryGetComponent(out BorderChecker borderChecker))
+        {
+            ss = borderChecker.tilesList[Random.Range(0, borderChecker.tilesList.Length)];
+        }
         if (ss.GetComponent<GridGame>().taken == true)
         {
             RandomStart();
@@ -111,27 +128,163 @@ public class GenerateGrid : MonoBehaviour
                 allPipes.pipeArrays[i].pipes[0].GetComponent<GridGame>().taken = true;
             }
         }
+        generated = true;
+        // Begin Snaking the Places.
+        for (int i = 0; i < allPipes.pipeArrays.Count; i++)
+        {
+            right = true;
+            left = true;
+            up = true;
+            down = true;
+            Snake(i, 0);
+        }
     }
 
     // Branch off
-    public void Snake(float pipe)
+    public void Snake(int i, int amt)
     {
+        // Generate Random Way
+        int tries = amt;
+        float dir = Random.Range(1, 5);
+        // Reliable Reference
+        if (allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null)
+        {
+            Debug.Log(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder.name);
+        }
+
+
+        // if to the right
+        if (tries != 4 && dir == 1 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder.GetComponent<GridGame>().taken == false) {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        } else
+        {
+            // Re-Roll
+            dir++;
+            tries++;
+        }
+
+        // If left
+        if (tries != 4 && dir == 2 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        } 
+        else
+        {
+            // Re-Roll
+            dir++;
+            tries++;
+        }
+
+        // If Up
+        if (tries != 4 && dir == 3 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        }
+        else
+        {
+            // Re-Roll
+            dir++;
+            tries++;
+        }
+
+        // If Down
+        if (tries != 4 && dir == 4 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        }
+        else
+        {
+            // Re-Roll
+            tries++;
+            dir = 1;
+        }
+
+        // Repeat
+        if (tries != 4 && dir == 1 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        }
+        else
+        {
+            // Re-Roll
+            dir++;
+            tries++;
+        }
+
+        // If left
+        if (tries != 4 && dir == 2 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        }
+        else
+        {
+            // Re-Roll
+            dir++;
+            tries++;
+        }
+
+        // If Up
+        if (tries != 4 && dir == 3 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        }
+        else
+        {
+            // Re-Roll
+            dir++;
+            tries++;
+        }
+
+        // If Down
+        if (tries != 4 && dir == 4 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder.GetComponent<GridGame>().taken == false)
+        {
+            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder);
+            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+        }
+        else
+        {
+            // Re-Roll
+            tries++;
+            dir++;
+        }
+
+
+        if (tries == 4)
+        {
+            if (allPipes.pipeArrays[i].pipes.Count < 2)
+            {
+                KillYourself(i);
+            }
+        }
 
     }
 
-    // Check to See if All Neighboring Squares Have at Least One Open Neighbor
-    public void Check(float pipe)
-    {
 
-    }
+    // Expand in Direction
+
+    // Check to See if Neighboring Square is Taken
+    //public bool Check(string dir, int i, int seg)
+    //{
+
+    //}
 
     // Wait
     public IEnumerator wait(float seconds)
     {
-        Debug.Log("started");
         yield return new WaitForSeconds(seconds);
-        Debug.Log("Ended");
         Generate();
+    }
+
+    public void KillYourself(int i)
+    {
+        allPipes.pipeArrays[i].pipes.Clear();
     }
 
 }

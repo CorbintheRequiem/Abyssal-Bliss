@@ -29,9 +29,9 @@ public class BorderChecker : MonoBehaviour
     public float timer = 0;
     public bool searching;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    void Awake()
     {
-        GameObject[] tiles = {null, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen};
+        GameObject[] tiles = {one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen};
         tilesList = tiles;
     }
 
