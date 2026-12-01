@@ -15,17 +15,22 @@ public class Hitbox : MonoBehaviour
 
     public void Attack(InputAction.CallbackContext ctx)
     {
-        RaycastHit2D hit = Physics2D.CircleCast(transform.position + (Vector3)swimming.movement, Vector2.zero, 0, attackLayer);
+        RaycastHit2D hit = Physics2D.CircleCast(transform.position + (Vector3)swimming.movement, attackRadius, Vector2.zero, 0, attackLayer);
 
         if (hit)
         {
             Debug.Log(hit.collider.gameObject.name);
-            Destroy(hit.collider.gameObject, 0);
+
+            if (hit.collider.TryGetComponent(out PlayerStats targetStats) && TryGetComponent(out PlayerStats playerstats))
+            {
+                float calculatedDamage = playerstats.damage - targetStats.defence;
+                targetStats.currentHealth -= calculatedDamage;
+            }
         }
     }
 
     private void OnDrawGizmos()
     {
-        Gizmos.DrawWireSphere(transform.position + (Vector3)swimming.mo, attackRadius);
+        Gizmos.DrawWireSphere(transform.position + (Vector3)swimming.movement, attackRadius);
     }
 }
