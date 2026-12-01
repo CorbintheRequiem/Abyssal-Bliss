@@ -8,7 +8,11 @@ public class WalkingMovement : MonoBehaviour
     public float speed = 8f;
     public float jumpHeight = 15f;
 
-    private float movement;
+    public float movement;
+
+    [SerializeField] private Vector2 offset;
+    [SerializeField]  private Vector2 boxSize;
+    [SerializeField]  private LayerMask boxLayer;
 
     void Awake()
     {
@@ -27,9 +31,21 @@ public class WalkingMovement : MonoBehaviour
 
     public void Jump(InputAction.CallbackContext ctx)
     {
-        if (ctx.ReadValue<float>() == 1)
-        {
+        if (ctx.canceled || !IsGrounded())
+            return;
+
             rb2d.linearVelocityY = jumpHeight;
-        }
+    }
+
+    private bool IsGrounded()
+    {
+        RaycastHit2D hit = Physics2D.BoxCast(transform.position + (Vector3)offset, boxSize, 0, Vector2.zero, 0, boxLayer);
+
+        return hit;
+    }
+
+    private void OnDrawGizmos()
+    {
+        Gizmos.DrawWireCube(transform.position + (Vector3)offset, boxSize);
     }
 }
