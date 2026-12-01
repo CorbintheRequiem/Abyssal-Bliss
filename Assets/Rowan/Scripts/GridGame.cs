@@ -6,6 +6,7 @@ public class GridGame : MonoBehaviour
     public GameObject uBorder;
     public GameObject lBorder;
     public GameObject rBorder;
+    public bool taken = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

@@ -152,6 +152,7 @@ MonoBehaviour:
   uBorder: {fileID: 866078921}
   lBorder: {fileID: 823055766}
   rBorder: {fileID: 1202199427}
+  taken: 0
 --- !u!4 &7582432
 Transform:
   m_ObjectHideFlags: 0
@@ -202,6 +203,7 @@ MonoBehaviour:
   uBorder: {fileID: 788278529}
   lBorder: {fileID: 313408514}
   rBorder: {fileID: 2066306251}
+  taken: 0
 --- !u!4 &16215819
 Transform:
   m_ObjectHideFlags: 0
@@ -252,6 +254,7 @@ MonoBehaviour:
   uBorder: {fileID: 732442614}
   lBorder: {fileID: 439771674}
   rBorder: {fileID: 648658817}
+  taken: 0
 --- !u!4 &30834622
 Transform:
   m_ObjectHideFlags: 0
@@ -503,6 +506,7 @@ MonoBehaviour:
   uBorder: {fileID: 439771674}
   lBorder: {fileID: 941314649}
   rBorder: {fileID: 1512433965}
+  taken: 0
 --- !u!1 &75732864
 GameObject:
   m_ObjectHideFlags: 0
@@ -1306,6 +1310,7 @@ MonoBehaviour:
   uBorder: {fileID: 594384022}
   lBorder: {fileID: 1764350656}
   rBorder: {fileID: 1994598402}
+  taken: 0
 --- !u!4 &176469453
 Transform:
   m_ObjectHideFlags: 0
@@ -1908,6 +1913,7 @@ MonoBehaviour:
   uBorder: {fileID: 895896387}
   lBorder: {fileID: 1663297294}
   rBorder: {fileID: 16215817}
+  taken: 0
 --- !u!4 &313408516
 Transform:
   m_ObjectHideFlags: 0
@@ -2050,6 +2056,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 1493761569}
   rBorder: {fileID: 1463627891}
+  taken: 0
 --- !u!4 &315962478
 Transform:
   m_ObjectHideFlags: 0
@@ -2226,6 +2233,7 @@ MonoBehaviour:
   uBorder: {fileID: 941314649}
   lBorder: {fileID: 0}
   rBorder: {fileID: 856660100}
+  taken: 0
 --- !u!4 &360527947
 Transform:
   m_ObjectHideFlags: 0
@@ -2402,6 +2410,7 @@ MonoBehaviour:
   uBorder: {fileID: 936592156}
   lBorder: {fileID: 457464825}
   rBorder: {fileID: 1377659053}
+  taken: 0
 --- !u!4 &373686880
 Transform:
   m_ObjectHideFlags: 0
@@ -2636,6 +2645,7 @@ MonoBehaviour:
   uBorder: {fileID: 549760626}
   lBorder: {fileID: 1499522402}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!4 &433763549
 Transform:
   m_ObjectHideFlags: 0
@@ -2686,6 +2696,7 @@ MonoBehaviour:
   uBorder: {fileID: 781412293}
   lBorder: {fileID: 531286854}
   rBorder: {fileID: 30834620}
+  taken: 0
 --- !u!4 &439771676
 Transform:
   m_ObjectHideFlags: 0
@@ -2828,6 +2839,7 @@ MonoBehaviour:
   uBorder: {fileID: 815805030}
   lBorder: {fileID: 866078921}
   rBorder: {fileID: 373686878}
+  taken: 0
 --- !u!4 &457464827
 Transform:
   m_ObjectHideFlags: 0
@@ -3154,6 +3166,7 @@ MonoBehaviour:
   uBorder: {fileID: 1463627891}
   lBorder: {fileID: 793956028}
   rBorder: {fileID: 1499522402}
+  taken: 0
 --- !u!4 &520739889
 Transform:
   m_ObjectHideFlags: 0
@@ -3204,6 +3217,7 @@ MonoBehaviour:
   uBorder: {fileID: 1955871365}
   lBorder: {fileID: 0}
   rBorder: {fileID: 439771674}
+  taken: 0
 --- !u!4 &531286856
 Transform:
   m_ObjectHideFlags: 0
@@ -3254,6 +3268,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 2017361654}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!4 &549760628
 Transform:
   m_ObjectHideFlags: 0
@@ -3812,6 +3827,7 @@ MonoBehaviour:
   uBorder: {fileID: 1850459157}
   lBorder: {fileID: 2036368595}
   rBorder: {fileID: 1559745035}
+  taken: 0
 --- !u!1 &596041571
 GameObject:
   m_ObjectHideFlags: 0
@@ -3971,6 +3987,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 1232396016}
   rBorder: {fileID: 1493761569}
+  taken: 0
 --- !u!4 &639103419
 Transform:
   m_ObjectHideFlags: 0
@@ -4038,6 +4055,7 @@ MonoBehaviour:
   uBorder: {fileID: 2127352878}
   lBorder: {fileID: 30834620}
   rBorder: {fileID: 1892076841}
+  taken: 0
 --- !u!1 &649796112
 GameObject:
   m_ObjectHideFlags: 0
@@ -4071,6 +4089,7 @@ MonoBehaviour:
   uBorder: {fileID: 639103417}
   lBorder: {fileID: 1870793821}
   rBorder: {fileID: 1940802640}
+  taken: 0
 --- !u!4 &649796114
 Transform:
   m_ObjectHideFlags: 0
@@ -4765,6 +4784,7 @@ MonoBehaviour:
   uBorder: {fileID: 1801920231}
   lBorder: {fileID: 1850459157}
   rBorder: {fileID: 1573011178}
+  taken: 0
 --- !u!4 &709310259
 Transform:
   m_ObjectHideFlags: 0
@@ -4832,6 +4852,7 @@ MonoBehaviour:
   uBorder: {fileID: 649796112}
   lBorder: {fileID: 781412293}
   rBorder: {fileID: 2127352878}
+  taken: 0
 --- !u!1 &781326810
 GameObject:
   m_ObjectHideFlags: 0
@@ -4974,6 +4995,7 @@ MonoBehaviour:
   uBorder: {fileID: 1870793821}
   lBorder: {fileID: 1955871365}
   rBorder: {fileID: 732442614}
+  taken: 0
 --- !u!1 &788278529
 GameObject:
   m_ObjectHideFlags: 0
@@ -5007,6 +5029,7 @@ MonoBehaviour:
   uBorder: {fileID: 1994598402}
   lBorder: {fileID: 895896387}
   rBorder: {fileID: 1827935628}
+  taken: 0
 --- !u!4 &788278531
 Transform:
   m_ObjectHideFlags: 0
@@ -5057,6 +5080,7 @@ MonoBehaviour:
   uBorder: {fileID: 315962476}
   lBorder: {fileID: 1940802640}
   rBorder: {fileID: 520739887}
+  taken: 0
 --- !u!4 &793956030
 Transform:
   m_ObjectHideFlags: 0
@@ -5199,6 +5223,7 @@ MonoBehaviour:
   uBorder: {fileID: 1512433965}
   lBorder: {fileID: 856660100}
   rBorder: {fileID: 936592156}
+  taken: 0
 --- !u!4 &815805032
 Transform:
   m_ObjectHideFlags: 0
@@ -5341,6 +5366,7 @@ MonoBehaviour:
   uBorder: {fileID: 1795494628}
   lBorder: {fileID: 0}
   rBorder: {fileID: 7582430}
+  taken: 0
 --- !u!4 &823055768
 Transform:
   m_ObjectHideFlags: 0
@@ -5640,6 +5666,7 @@ MonoBehaviour:
   uBorder: {fileID: 61327301}
   lBorder: {fileID: 360527945}
   rBorder: {fileID: 815805030}
+  taken: 0
 --- !u!4 &856660102
 Transform:
   m_ObjectHideFlags: 0
@@ -5690,6 +5717,7 @@ MonoBehaviour:
   uBorder: {fileID: 856660100}
   lBorder: {fileID: 1795494628}
   rBorder: {fileID: 457464825}
+  taken: 0
 --- !u!4 &866078923
 Transform:
   m_ObjectHideFlags: 0
@@ -6108,6 +6136,7 @@ MonoBehaviour:
   uBorder: {fileID: 176469451}
   lBorder: {fileID: 1377659053}
   rBorder: {fileID: 788278529}
+  taken: 0
 --- !u!4 &895896389
 Transform:
   m_ObjectHideFlags: 0
@@ -6468,6 +6497,7 @@ MonoBehaviour:
   uBorder: {fileID: 2048326451}
   lBorder: {fileID: 815805030}
   rBorder: {fileID: 1764350656}
+  taken: 0
 --- !u!4 &936592158
 Transform:
   m_ObjectHideFlags: 0
@@ -6518,6 +6548,7 @@ MonoBehaviour:
   uBorder: {fileID: 531286854}
   lBorder: {fileID: 0}
   rBorder: {fileID: 61327301}
+  taken: 0
 --- !u!4 &941314651
 Transform:
   m_ObjectHideFlags: 0
@@ -7318,6 +7349,7 @@ MonoBehaviour:
   uBorder: {fileID: 793956028}
   lBorder: {fileID: 2127352878}
   rBorder: {fileID: 1012988794}
+  taken: 0
 --- !u!4 &1010796727
 Transform:
   m_ObjectHideFlags: 0
@@ -7460,6 +7492,7 @@ MonoBehaviour:
   uBorder: {fileID: 520739887}
   lBorder: {fileID: 1010796725}
   rBorder: {fileID: 1801920231}
+  taken: 0
 --- !u!4 &1012988796
 Transform:
   m_ObjectHideFlags: 0
@@ -7903,6 +7936,7 @@ MonoBehaviour:
   grids: []
   allPipes:
     pipeArrays: []
+  generated: 0
 --- !u!1 &1085082676
 GameObject:
   m_ObjectHideFlags: 0
@@ -8672,6 +8706,7 @@ MonoBehaviour:
   uBorder: {fileID: 1430873345}
   lBorder: {fileID: 0}
   rBorder: {fileID: 1870793821}
+  taken: 0
 --- !u!4 &1175294006
 Transform:
   m_ObjectHideFlags: 0
@@ -8923,6 +8958,7 @@ MonoBehaviour:
   uBorder: {fileID: 457464825}
   lBorder: {fileID: 7582430}
   rBorder: {fileID: 1579921654}
+  taken: 0
 --- !u!1 &1205831860
 GameObject:
   m_ObjectHideFlags: 0
@@ -9137,6 +9173,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 1430873345}
   rBorder: {fileID: 639103417}
+  taken: 0
 --- !u!1 &1248232983
 GameObject:
   m_ObjectHideFlags: 0
@@ -10081,6 +10118,7 @@ MonoBehaviour:
   uBorder: {fileID: 1750749849}
   lBorder: {fileID: 1994598402}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!4 &1333948021
 Transform:
   m_ObjectHideFlags: 0
@@ -10315,6 +10353,7 @@ MonoBehaviour:
   uBorder: {fileID: 1764350656}
   lBorder: {fileID: 373686878}
   rBorder: {fileID: 895896387}
+  taken: 0
 --- !u!4 &1377659055
 Transform:
   m_ObjectHideFlags: 0
@@ -10508,6 +10547,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 0}
   rBorder: {fileID: 1232396016}
+  taken: 0
 --- !u!1 &1463627891
 GameObject:
   m_ObjectHideFlags: 0
@@ -10541,6 +10581,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 315962476}
   rBorder: {fileID: 2017361654}
+  taken: 0
 --- !u!4 &1463627893
 Transform:
   m_ObjectHideFlags: 0
@@ -10775,6 +10816,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 639103417}
   rBorder: {fileID: 315962476}
+  taken: 0
 --- !u!4 &1493761571
 Transform:
   m_ObjectHideFlags: 0
@@ -10917,6 +10959,7 @@ MonoBehaviour:
   uBorder: {fileID: 2017361654}
   lBorder: {fileID: 520739887}
   rBorder: {fileID: 433763547}
+  taken: 0
 --- !u!4 &1499522404
 Transform:
   m_ObjectHideFlags: 0
@@ -10984,6 +11027,7 @@ MonoBehaviour:
   uBorder: {fileID: 30834620}
   lBorder: {fileID: 61327301}
   rBorder: {fileID: 2048326451}
+  taken: 0
 --- !u!1 &1514681978
 GameObject:
   m_ObjectHideFlags: 0
@@ -11218,6 +11262,7 @@ MonoBehaviour:
   uBorder: {fileID: 709310257}
   lBorder: {fileID: 594384022}
   rBorder: {fileID: 1750749849}
+  taken: 0
 --- !u!1 &1571538856
 GameObject:
   m_ObjectHideFlags: 0
@@ -11360,6 +11405,7 @@ MonoBehaviour:
   uBorder: {fileID: 1960468543}
   lBorder: {fileID: 709310257}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!1 &1579921654
 GameObject:
   m_ObjectHideFlags: 0
@@ -11393,6 +11439,7 @@ MonoBehaviour:
   uBorder: {fileID: 373686878}
   lBorder: {fileID: 1202199427}
   rBorder: {fileID: 1663297294}
+  taken: 0
 --- !u!4 &1579921656
 Transform:
   m_ObjectHideFlags: 0
@@ -11845,6 +11892,7 @@ MonoBehaviour:
   uBorder: {fileID: 1377659053}
   lBorder: {fileID: 1579921654}
   rBorder: {fileID: 313408514}
+  taken: 0
 --- !u!4 &1663297296
 Transform:
   m_ObjectHideFlags: 0
@@ -12539,6 +12587,7 @@ MonoBehaviour:
   uBorder: {fileID: 1573011178}
   lBorder: {fileID: 1559745035}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!4 &1750749851
 Transform:
   m_ObjectHideFlags: 0
@@ -12589,6 +12638,7 @@ MonoBehaviour:
   uBorder: {fileID: 2036368595}
   lBorder: {fileID: 936592156}
   rBorder: {fileID: 176469451}
+  taken: 0
 --- !u!4 &1764350658
 Transform:
   m_ObjectHideFlags: 0
@@ -12875,6 +12925,7 @@ MonoBehaviour:
   uBorder: {fileID: 360527945}
   lBorder: {fileID: 0}
   rBorder: {fileID: 866078921}
+  taken: 0
 --- !u!4 &1795494630
 Transform:
   m_ObjectHideFlags: 0
@@ -12925,6 +12976,7 @@ MonoBehaviour:
   uBorder: {fileID: 1499522402}
   lBorder: {fileID: 1012988794}
   rBorder: {fileID: 1960468543}
+  taken: 0
 --- !u!4 &1801920233
 Transform:
   m_ObjectHideFlags: 0
@@ -13006,6 +13058,7 @@ MonoBehaviour:
   uBorder: {fileID: 1333948019}
   lBorder: {fileID: 788278529}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!4 &1827935630
 Transform:
   m_ObjectHideFlags: 0
@@ -13240,6 +13293,7 @@ MonoBehaviour:
   uBorder: {fileID: 1012988794}
   lBorder: {fileID: 1892076841}
   rBorder: {fileID: 709310257}
+  taken: 0
 --- !u!4 &1850459159
 Transform:
   m_ObjectHideFlags: 0
@@ -13658,6 +13712,7 @@ MonoBehaviour:
   uBorder: {fileID: 1232396016}
   lBorder: {fileID: 1175294004}
   rBorder: {fileID: 649796112}
+  taken: 0
 --- !u!4 &1870793823
 Transform:
   m_ObjectHideFlags: 0
@@ -13892,6 +13947,7 @@ MonoBehaviour:
   uBorder: {fileID: 1010796725}
   lBorder: {fileID: 648658817}
   rBorder: {fileID: 1850459157}
+  taken: 0
 --- !u!4 &1892076843
 Transform:
   m_ObjectHideFlags: 0
@@ -14218,6 +14274,7 @@ MonoBehaviour:
   uBorder: {fileID: 1493761569}
   lBorder: {fileID: 649796112}
   rBorder: {fileID: 793956028}
+  taken: 0
 --- !u!4 &1940802642
 Transform:
   m_ObjectHideFlags: 0
@@ -14268,6 +14325,7 @@ MonoBehaviour:
   uBorder: {fileID: 1175294004}
   lBorder: {fileID: 0}
   rBorder: {fileID: 781412293}
+  taken: 0
 --- !u!4 &1955871367
 Transform:
   m_ObjectHideFlags: 0
@@ -14410,6 +14468,7 @@ MonoBehaviour:
   uBorder: {fileID: 433763547}
   lBorder: {fileID: 1801920231}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!4 &1960468545
 Transform:
   m_ObjectHideFlags: 0
@@ -14750,6 +14809,7 @@ MonoBehaviour:
   uBorder: {fileID: 1559745035}
   lBorder: {fileID: 176469451}
   rBorder: {fileID: 1333948019}
+  taken: 0
 --- !u!4 &1994598404
 Transform:
   m_ObjectHideFlags: 0
@@ -15168,6 +15228,7 @@ MonoBehaviour:
   uBorder: {fileID: 0}
   lBorder: {fileID: 1463627891}
   rBorder: {fileID: 549760626}
+  taken: 0
 --- !u!4 &2017361656
 Transform:
   m_ObjectHideFlags: 0
@@ -15695,6 +15756,7 @@ MonoBehaviour:
   uBorder: {fileID: 1892076841}
   lBorder: {fileID: 2048326451}
   rBorder: {fileID: 594384022}
+  taken: 0
 --- !u!1 &2043057501
 GameObject:
   m_ObjectHideFlags: 0
@@ -15728,8 +15790,8 @@ Transform:
   - {fileID: 793956030}
   - {fileID: 1010796727}
   - {fileID: 1892076843}
-  - {fileID: 1850459159}
   - {fileID: 709310259}
+  - {fileID: 1850459159}
   - {fileID: 1573011179}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -15783,6 +15845,7 @@ MonoBehaviour:
   uBorder: {fileID: 648658817}
   lBorder: {fileID: 1512433965}
   rBorder: {fileID: 2036368595}
+  taken: 0
 --- !u!1 &2052572211
 GameObject:
   m_ObjectHideFlags: 0
@@ -15867,6 +15930,7 @@ MonoBehaviour:
   uBorder: {fileID: 1827935628}
   lBorder: {fileID: 16215817}
   rBorder: {fileID: 0}
+  taken: 0
 --- !u!1 &2067542511
 GameObject:
   m_ObjectHideFlags: 0
@@ -16245,6 +16309,7 @@ MonoBehaviour:
   uBorder: {fileID: 1940802640}
   lBorder: {fileID: 732442614}
   rBorder: {fileID: 1010796725}
+  taken: 0
 --- !u!4 &2127352880
 Transform:
   m_ObjectHideFlags: 0
