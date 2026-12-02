@@ -17,6 +17,8 @@ public class Hitbox : MonoBehaviour
     {
         RaycastHit2D hit = Physics2D.CircleCast(transform.position + (Vector3)swimming.movement, attackRadius, Vector2.zero, 0, attackLayer);
 
+        Debug.Log(hit.collider.gameObject.name);
+
         if (hit)
         {
             Debug.Log(hit.collider.gameObject.name);
