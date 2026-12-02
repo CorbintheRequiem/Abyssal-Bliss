@@ -71,6 +71,10 @@ public class GenerateGrid : MonoBehaviour
     private bool left = true;
     private bool up = true;
     private bool down = true;
+    private bool rerun = false;
+
+    // Debugging Values
+    public int DirectionForSnaking;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -87,17 +91,32 @@ public class GenerateGrid : MonoBehaviour
     {
         Generate();
     }
-
     // Update is called once per frame
     void Update()
     {
         if (generated)
         {
-            for (int i = 0; i < 10; i++)
+            for (int i = 0; i < 16; i++)
             {
-                allPipes.pipeArrays[i].pipes[0].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
+                if (Grid1.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
+                {
+                    Grid1.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
+                }
+                if (Grid2.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
+                {
+                    Grid2.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
+                }
+                if (Grid3.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
+                {
+                    Grid3.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
+                }
+                if (Grid4.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
+                {
+                    Grid4.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
+                }
             }
         }
+
     }
 
     // Generates a random spawn point and begins the pipe
@@ -130,13 +149,16 @@ public class GenerateGrid : MonoBehaviour
         }
         generated = true;
         // Begin Snaking the Places.
-        for (int i = 0; i < allPipes.pipeArrays.Count; i++)
+        for (int b = 0; b < 9; b++)
         {
-            right = true;
-            left = true;
-            up = true;
-            down = true;
-            Snake(i, 0);
+            for (int i = 0; i < allPipes.pipeArrays.Count; i++)
+            {
+                left = true;
+                right = true;
+                down = true;
+                up = true;
+                Snake(i, 0);
+            }
         }
     }
 
@@ -146,6 +168,7 @@ public class GenerateGrid : MonoBehaviour
         // Generate Random Way
         int tries = amt;
         float dir = Random.Range(1, 5);
+        rerun = false;
         // Reliable Reference
         if (allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null)
         {
@@ -157,7 +180,7 @@ public class GenerateGrid : MonoBehaviour
         if (tries != 4 && dir == 1 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder.GetComponent<GridGame>().taken == false) {
             allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder);
             allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
-        } else
+        } else if (dir == 1)
         {
             // Re-Roll
             dir++;
@@ -165,12 +188,14 @@ public class GenerateGrid : MonoBehaviour
         }
 
         // If left
+        
         if (tries != 4 && dir == 2 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder.GetComponent<GridGame>().taken == false)
         {
+            Debug.Log("Checking Left!");
             allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder);
             allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
         } 
-        else
+        else if (dir == 2)
         {
             // Re-Roll
             dir++;
@@ -183,7 +208,7 @@ public class GenerateGrid : MonoBehaviour
             allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder);
             allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
         }
-        else
+        else if (dir == 3)
         {
             // Re-Roll
             dir++;
@@ -196,66 +221,59 @@ public class GenerateGrid : MonoBehaviour
             allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder);
             allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
         }
-        else
+        else if (dir == 4)
         {
             // Re-Roll
             tries++;
             dir = 1;
+            rerun = true;
         }
 
         // Repeat
-        if (tries != 4 && dir == 1 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder.GetComponent<GridGame>().taken == false)
+        if (rerun)
         {
-            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder);
-            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
-        }
-        else
-        {
-            // Re-Roll
-            dir++;
-            tries++;
-        }
+            // if to the right
+            if (tries != 4 && dir == 1 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder.GetComponent<GridGame>().taken == false)
+            {
+                allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().rBorder);
+                allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+            }
+            else if (dir == 1)
+            {
+                // Re-Roll
+                dir++;
+                tries++;
+            }
 
-        // If left
-        if (tries != 4 && dir == 2 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder.GetComponent<GridGame>().taken == false)
-        {
-            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder);
-            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
-        }
-        else
-        {
-            // Re-Roll
-            dir++;
-            tries++;
-        }
+            // If left
 
-        // If Up
-        if (tries != 4 && dir == 3 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder.GetComponent<GridGame>().taken == false)
-        {
-            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder);
-            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
-        }
-        else
-        {
-            // Re-Roll
-            dir++;
-            tries++;
-        }
+            if (tries != 4 && dir == 2 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder.GetComponent<GridGame>().taken == false)
+            {
+                Debug.Log("Checking Left!");
+                allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().lBorder);
+                allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+            }
+            else if (dir == 2)
+            {
+                // Re-Roll
+                dir++;
+                tries++;
+            }
 
-        // If Down
-        if (tries != 4 && dir == 4 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder.GetComponent<GridGame>().taken == false)
-        {
-            allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().dBorder);
-            allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
-        }
-        else
-        {
-            // Re-Roll
-            tries++;
-            dir++;
-        }
+            // If Up
+            if (tries != 4 && dir == 3 && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder != null && allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder.GetComponent<GridGame>().taken == false)
+            {
+                allPipes.pipeArrays[i].pipes.Add(allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().uBorder);
+                allPipes.pipeArrays[i].pipes[^1].GetComponent<GridGame>().taken = true;
+            }
+            else if (dir == 3)
+            {
+                // Re-Roll
+                dir++;
+                tries++;
+            }
 
-
+        }
         if (tries == 4)
         {
             if (allPipes.pipeArrays[i].pipes.Count < 2)
@@ -284,7 +302,8 @@ public class GenerateGrid : MonoBehaviour
 
     public void KillYourself(int i)
     {
-        allPipes.pipeArrays[i].pipes.Clear();
+        Debug.Log("It's slenderman");
+        //allPipes.pipeArrays[i].pipes.Clear();
     }
 
 }
