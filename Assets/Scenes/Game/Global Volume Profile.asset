@@ -58,7 +58,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e021b4c809a781e468c2988c016ebbea, type: 3}
   m_Name: ColorLookup
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ColorLookup
-  active: 1
+  active: 0
   texture:
     m_OverrideState: 1
     m_Value: {fileID: 0}
@@ -208,13 +208,13 @@ MonoBehaviour:
   active: 1
   mode:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 1
   quality:
     m_OverrideState: 1
     m_Value: 2
   intensity:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 0.201
   clamp:
     m_OverrideState: 1
     m_Value: 0.05
@@ -563,7 +563,7 @@ MonoBehaviour:
   active: 1
   mode:
     m_OverrideState: 1
-    m_Value: 2
+    m_Value: 0
   neutralHDRRangeReductionMode:
     m_OverrideState: 1
     m_Value: 2
@@ -603,13 +603,13 @@ MonoBehaviour:
   active: 1
   redOutRedIn:
     m_OverrideState: 1
-    m_Value: 45
+    m_Value: 50
   redOutGreenIn:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 10
   redOutBlueIn:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 10
   greenOutRedIn:
     m_OverrideState: 1
     m_Value: 0
@@ -618,16 +618,16 @@ MonoBehaviour:
     m_Value: 65
   greenOutBlueIn:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 25
   blueOutRedIn:
     m_OverrideState: 1
     m_Value: 0
   blueOutGreenIn:
     m_OverrideState: 1
-    m_Value: 0
+    m_Value: 40
   blueOutBlueIn:
     m_OverrideState: 1
-    m_Value: 100
+    m_Value: 75
 --- !u!114 &5881994766492539836
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -699,13 +699,13 @@ MonoBehaviour:
   active: 1
   shadows:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 1, z: 1, w: 0}
+    m_Value: {x: 1, y: 1, z: 1, w: -0.40080166}
   midtones:
     m_OverrideState: 1
     m_Value: {x: 1, y: 1, z: 1, w: 0}
   highlights:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 1, z: 1, w: 0}
+    m_Value: {x: 1, y: 1, z: 1, w: 0.100200415}
   shadowsStart:
     m_OverrideState: 1
     m_Value: 0
@@ -762,11 +762,11 @@ MonoBehaviour:
     m_OverrideState: 1
     m_Value: 6
   dirtTexture:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: {fileID: 2800000, guid: a5b8fcdd7b073ae4cb9aeb82b197b0e8, type: 3}
     dimension: 1
   dirtIntensity:
-    m_OverrideState: 1
+    m_OverrideState: 0
     m_Value: 20.6
 --- !u!114 &7205541090227465963
 MonoBehaviour:
