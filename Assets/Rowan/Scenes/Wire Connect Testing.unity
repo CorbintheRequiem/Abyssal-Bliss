@@ -7937,6 +7937,7 @@ MonoBehaviour:
   allPipes:
     pipeArrays: []
   generated: 0
+  DirectionForSnaking: 1
 --- !u!1 &1085082676
 GameObject:
   m_ObjectHideFlags: 0
