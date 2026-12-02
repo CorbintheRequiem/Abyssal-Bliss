@@ -366,7 +366,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -178, y: 95}
+  m_AnchoredPosition: {x: -731, y: 432}
   m_SizeDelta: {x: 424.1471, y: 154.9077}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &286477631
@@ -450,7 +450,7 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -468,7 +468,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 1
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1461816612}
   m_PlaneDistance: 100
   m_PixelPerfect: 1
   m_ReceivesEvents: 1
@@ -803,8 +803,12 @@ PrefabInstance:
       value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 2596429957160888335, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
+      propertyPath: defence
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2596429957160888335, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: maxHealth
-      value: 25
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 3111441405484803610, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -824,11 +828,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6363834532373053990, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.56
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 6363834532373053990, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.22091
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6363834532373053990, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -864,7 +868,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8874034161562603562, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: m_Size.x
-      value: 0.5
+      value: 0.79
       objectReference: {fileID: 0}
     - target: {fileID: 8874034161562603562, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
       propertyPath: m_Size.y
@@ -1197,8 +1201,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -18.326, y: 49.564}
-  m_SizeDelta: {x: 387.496, y: 55.7802}
+  m_AnchoredPosition: {x: 97.57976, y: 33.21771}
+  m_SizeDelta: {x: 619.3075, y: 88.4725}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1082992384
 MonoBehaviour:
@@ -1225,7 +1229,7 @@ MonoBehaviour:
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 0
-  m_FillAmount: 0.996
+  m_FillAmount: 1
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
@@ -1272,8 +1276,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -70.846, y: 0}
-  m_SizeDelta: {x: 282.4556, y: 33.2795}
+  m_AnchoredPosition: {x: 37.82187, y: -37.35507}
+  m_SizeDelta: {x: 499.7911, y: 29.9037}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1099643525
 MonoBehaviour:
@@ -1502,6 +1506,7 @@ GameObject:
   - component: {fileID: 1461816612}
   - component: {fileID: 1461816611}
   - component: {fileID: 1461816614}
+  - component: {fileID: 1461816615}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1627,6 +1632,21 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1461816615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1461816610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a1c252b34318c643b18ac99396c075a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  target: {fileID: 1526601670}
+  cameraSpeed: 5
+  offset: {x: 0, y: 0, z: -5}
 --- !u!1 &1526601670 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4069308890017198641, guid: 908f52113d3067a488cee47c7169f92e, type: 3}
@@ -1647,7 +1667,7 @@ MonoBehaviour:
   attackRadius: 1.5
   attackLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!1 &1573417277
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,7 +1755,8 @@ GameObject:
   - component: {fileID: 1722498093}
   - component: {fileID: 1722498092}
   - component: {fileID: 1722498095}
-  m_Layer: 0
+  - component: {fileID: 1722498096}
+  m_Layer: 3
   m_Name: Triangle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1788,9 +1809,9 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.0038790703, y: 0.34075886}
-      - {x: -0.3991542, y: -0.26927322}
-      - {x: 0.38363934, y: -0.26539457}
+    - - {x: 0.0025892258, y: 0.43298882}
+      - {x: -0.44227648, y: -0.29083437}
+      - {x: 0.43107414, y: -0.28911185}
   m_UseDelaunayMesh: 1
 --- !u!212 &1722498093
 SpriteRenderer:
@@ -1861,7 +1882,7 @@ Transform:
   m_GameObject: {fileID: 1722498091}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.15379, y: 0.10085, z: 0}
+  m_LocalPosition: {x: 5, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1883,10 +1904,23 @@ MonoBehaviour:
   currentHealth: 0
   maxOxy: 12
   currentOxy: 0
-  damage: 2
+  damage: 5
   defence: 1
   currency: 100000
   isDead: 0
+--- !u!114 &1722498096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722498091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67a283732510595458fceb53f44e3e87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hazards
+  damage: 2
 --- !u!1 &1866267124
 GameObject:
   m_ObjectHideFlags: 0
