@@ -4,10 +4,10 @@ public class MovementManager : MonoBehaviour
 {
     private bool isWalking;
     public bool thisSceneWalk;
-    [SerializeField] private MonoBehaviour swimmingMovement;
-    [SerializeField] private MonoBehaviour walkingMovement;
+    private MonoBehaviour swimmingMovement;
+    private MonoBehaviour walkingMovement;
 
-    public Rigidbody2D player;
+    private Rigidbody2D player;
 
     private void Start()
     {
@@ -15,6 +15,9 @@ public class MovementManager : MonoBehaviour
         {
             SwitchToWalking();
         }
+        swimmingMovement = GetComponent<SwimmingMovement>();
+        walkingMovement = GetComponent<WalkingMovement>();
+        player = GetComponent<Rigidbody2D>();
     }
 
     public void SwitchToWalking()
