@@ -37,7 +37,7 @@ public class WalkingMovement : MonoBehaviour
             rb2d.linearVelocityY = jumpHeight;
     }
 
-    private bool IsGrounded()
+    public bool IsGrounded()
     {
         RaycastHit2D hit = Physics2D.BoxCast(transform.position + (Vector3)offset, boxSize, 0, Vector2.zero, 0, boxLayer);
 

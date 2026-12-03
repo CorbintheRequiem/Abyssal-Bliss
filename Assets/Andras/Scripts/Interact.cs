@@ -5,8 +5,8 @@ public class Interact : MonoBehaviour
 {
     private Camera camera;
 
-    private GameObject interactionArea;
-    private Collider2D interactCollision;
+    [SerializeField] private GameObject interactionArea;
+    private GameObject interactCollision;
     private Interactable interactable;
 
     private void Start()
@@ -27,7 +27,7 @@ public class Interact : MonoBehaviour
         if (ctx.ReadValue<float>() == 0)
             return;
 
-        if (interactCollision)
+        if (interactCollision.layer == LayerMask.NameToLayer("Interactable") && interactCollision.TryGetComponent(out Interactable interactable))
         {
             interactable.onInteract.Invoke();
         }
@@ -37,7 +37,7 @@ public class Interact : MonoBehaviour
     {
         if (collision.TryGetComponent(out Interactable interactable))
         {
-            interactCollision = collision;
+            interactCollision = collision.gameObject;
         }
     }
 
@@ -47,10 +47,5 @@ public class Interact : MonoBehaviour
         {
             interactCollision = null;
         }
-    }
-
-    private void OnDrawGizmos()
-    {
-        ;
     }
 }
