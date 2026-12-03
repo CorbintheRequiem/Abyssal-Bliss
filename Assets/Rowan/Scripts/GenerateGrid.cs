@@ -4,6 +4,8 @@ using System.Linq;
 using Unity.VisualScripting;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 
 [System.Serializable]
 public class PipeArray2D
@@ -83,6 +85,23 @@ public class GenerateGrid : MonoBehaviour
         GameObject[][] pipeList = { pipe1, pipe2, pipe3, pipe4, pipe5, pipe6, pipe7, pipe8, pipe9, pipe10 };
         allPipes = new(pipeList);
         grids = gridlist;
+
+
+
+        var pos = Mouse.current.position.ReadValue();
+        var worldPos = Camera.main.ScreenToWorldPoint(pos);
+        var col = Physics2D.OverlapPoint(worldPos);
+
+        if (col)
+        {
+            Debug.Log(col.transform.parent.name);
+        }
+
+
+
+
+
+
         
 
         // USE THIS ONE allPipes.pipeArrays[0].pipes.Add(RandomStart());
@@ -94,28 +113,51 @@ public class GenerateGrid : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (generated)
+        // Color In Pipes
+        for (int i = 0; i < allPipes.pipeArrays[0].pipes.Count; i++)
         {
-            for (int i = 0; i < 16; i++)
-            {
-                if (Grid1.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
-                {
-                    Grid1.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
-                }
-                if (Grid2.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
-                {
-                    Grid2.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
-                }
-                if (Grid3.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
-                {
-                    Grid3.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
-                }
-                if (Grid4.GetComponent<BorderChecker>().tilesList[i].GetComponent<GridGame>().taken == true)
-                {
-                    Grid4.GetComponent<BorderChecker>().tilesList[i].transform.Find("Square (1)").GetComponent<SpriteRenderer>().enabled = false;
-                }
-            }
+            allPipes.pipeArrays[0].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.red;
         }
+        for (int i = 0; i < allPipes.pipeArrays[1].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[1].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.orange;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[2].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[2].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.yellow;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[3].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[3].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.limeGreen;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[4].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[4].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.green;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[5].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[5].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.lightBlue;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[6].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[6].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.blue;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[7].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[7].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.cyan;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[8].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[8].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.magenta;
+        }
+        for (int i = 0; i < allPipes.pipeArrays[9].pipes.Count; i++)
+        {
+            allPipes.pipeArrays[9].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.purple;
+        }
+        if (generated)
+            {
+
+            }
 
     }
 
@@ -160,6 +202,7 @@ public class GenerateGrid : MonoBehaviour
                 Snake(i, 0);
             }
         }
+        gameObject.GetComponent<GameManager>().ListEnds();
     }
 
     // Branch off
@@ -306,4 +349,22 @@ public class GenerateGrid : MonoBehaviour
         //allPipes.pipeArrays[i].pipes.Clear();
     }
 
+
+}
+
+
+
+
+// New Class
+public class UIHoverDetector : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
+{
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        Debug.Log("Mouse entered UI: " + gameObject.name);
+    }
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        Debug.Log("Mouse exited UI: " + gameObject.name);
+    }
 }
