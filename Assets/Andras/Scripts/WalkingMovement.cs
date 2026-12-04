@@ -22,6 +22,10 @@ public class WalkingMovement : MonoBehaviour
     void Update()
     {
         rb2d.linearVelocityX = movement;
+        if (transform.rotation != Quaternion.identity)
+        {
+            transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, 270 * Time.deltaTime);
+        }
     }
 
     public void Move(InputAction.CallbackContext ctx)
