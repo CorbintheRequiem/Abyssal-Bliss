@@ -416,17 +416,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
   m_PrefabInstance: {fileID: 8145091958550203238}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5250556076304694445 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-  m_PrefabInstance: {fileID: 8145091958550203238}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5250556076304694443}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 474074b73238e8c48911f209d55dee89, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MovementManager
 --- !u!1001 &8145091958550203238
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -475,53 +464,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_Target
-      value: 
-      objectReference: {fileID: 5250556076304694445}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: SwitchToSwimming
-      objectReference: {fileID: 0}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: MovementManager, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_ActionEvents.Array.data[5].m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: offset.y
-      value: -1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: boxSize.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: boxSize.y
-      value: 1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: boxLayer.m_Bits
-      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

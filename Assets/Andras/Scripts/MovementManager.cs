@@ -14,15 +14,19 @@ public class MovementManager : MonoBehaviour
     [SerializeField]private Vector2 boxSize;
     [SerializeField]private LayerMask boxLayer;
 
+    private void Awake()
+    {
+        swimmingMovement = GetComponent<SwimmingMovement>();
+        walkingMovement = GetComponent<WalkingMovement>();
+        player = GetComponent<Rigidbody2D>();
+    }
+
     private void Start()
     {
         if (thisSceneWalk)
         {
             SwitchToWalking();
         }
-        swimmingMovement = GetComponent<SwimmingMovement>();
-        walkingMovement = GetComponent<WalkingMovement>();
-        player = GetComponent<Rigidbody2D>();
     }
 
     private void Update()
@@ -40,15 +44,6 @@ public class MovementManager : MonoBehaviour
         return hit;
     }
 
-    public bool Walking
-    {
-        get => isWalking;
-        set
-        {
-
-        }
-    }
-
     public void SwitchToWalking()
     {
         player.gravityScale = 5;
@@ -63,11 +58,14 @@ public class MovementManager : MonoBehaviour
         if (walkingMovement.IsGrounded() && CantStartSwimming() || ctx.canceled)
             return;
 
-        player.gravityScale = 0;
-        player.freezeRotation = false;
-        swimmingMovement.enabled = true;
-        walkingMovement.enabled = false;
-        isWalking = false;
+        if (!thisSceneWalk)
+        {
+            player.gravityScale = 0;
+            player.freezeRotation = false;
+            swimmingMovement.enabled = true;
+            walkingMovement.enabled = false;
+            isWalking = false;
+        }
     }
 
     private void OnDrawGizmos()
