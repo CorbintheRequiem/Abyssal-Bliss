@@ -13,6 +13,7 @@ public class ButtonActions : MonoBehaviour
 
     public void Quit()
     {
+        Debug.Log("im outta here");
         Application.Quit();
     }
 }

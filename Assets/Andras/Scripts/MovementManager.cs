@@ -1,13 +1,25 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class MovementManager : MonoBehaviour
 {
     private bool isWalking;
     public bool thisSceneWalk;
-    private MonoBehaviour swimmingMovement;
-    private MonoBehaviour walkingMovement;
+    public SwimmingMovement swimmingMovement;
+    public WalkingMovement walkingMovement;
 
     private Rigidbody2D player;
+
+    [SerializeField]private Vector2 offset;
+    [SerializeField]private Vector2 boxSize;
+    [SerializeField]private LayerMask boxLayer;
+
+    private void Awake()
+    {
+        swimmingMovement = GetComponent<SwimmingMovement>();
+        walkingMovement = GetComponent<WalkingMovement>();
+        player = GetComponent<Rigidbody2D>();
+    }
 
     private void Start()
     {
@@ -15,9 +27,21 @@ public class MovementManager : MonoBehaviour
         {
             SwitchToWalking();
         }
-        swimmingMovement = GetComponent<SwimmingMovement>();
-        walkingMovement = GetComponent<WalkingMovement>();
-        player = GetComponent<Rigidbody2D>();
+    }
+
+    private void Update()
+    {
+        if (!isWalking && walkingMovement.IsGrounded())
+        {
+            SwitchToWalking();
+        }
+    }
+
+    private bool CantStartSwimming()
+    {
+        RaycastHit2D hit = Physics2D.BoxCast(transform.position + (Vector3)offset, boxSize, 0, Vector2.zero, 0, boxLayer);
+
+        return hit;
     }
 
     public void SwitchToWalking()
@@ -29,12 +53,23 @@ public class MovementManager : MonoBehaviour
         isWalking = true;
     }
 
-    public void SwitchToSwimming()
+    public void SwitchToSwimming(InputAction.CallbackContext ctx)
     {
-        player.gravityScale = 0;
-        player.freezeRotation = false;
-        swimmingMovement.enabled = true;
-        walkingMovement.enabled = false;
-        isWalking = false;
+        if (walkingMovement.IsGrounded() && CantStartSwimming() || ctx.canceled)
+            return;
+
+        if (!thisSceneWalk)
+        {
+            player.gravityScale = 0;
+            player.freezeRotation = false;
+            swimmingMovement.enabled = true;
+            walkingMovement.enabled = false;
+            isWalking = false;
+        }
+    }
+
+    private void OnDrawGizmos()
+    {
+        Gizmos.DrawWireCube(transform.position + (Vector3)offset, boxSize);
     }
 }
