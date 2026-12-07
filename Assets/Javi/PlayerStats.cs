@@ -1,4 +1,6 @@
+using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerStats : MonoBehaviour
 {
@@ -19,6 +21,11 @@ public class PlayerStats : MonoBehaviour
 
     [Tooltip("Amount of mula Entity has")] public int currency;
     [Tooltip("if Entity is Alive or not")] public bool isDead;
+
+    public void DeathScreen(string sceneName)
+    {
+        SceneManager.LoadScene(sceneName);
+    }
 
     private void Start()
     {
