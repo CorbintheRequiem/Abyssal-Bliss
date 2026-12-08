@@ -605,6 +605,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 493803177}
   m_CullTransparentMesh: 1
+--- !u!114 &567266660 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 572192195866385919, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
+  m_PrefabInstance: {fileID: 6866551724180413270}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &688390477
 GameObject:
   m_ObjectHideFlags: 0
@@ -1104,6 +1115,14 @@ PrefabInstance:
     - target: {fileID: 708935322354516748, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7180373324886006012, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: maxOxy
+      value: 13.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7180373324886006012, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: maxHealth
+      value: 10.3
       objectReference: {fileID: 0}
     - target: {fileID: 7674346826391897852, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Size.x
@@ -4989,8 +5008,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 289222813}
     m_Modifications:
     - target: {fileID: 572192195866385919, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
+      propertyPath: m_FillAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 572192195866385919, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
       propertyPath: m_FillOrigin
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3106974422048763659, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
+      propertyPath: ui
+      value: 
+      objectReference: {fileID: 567266660}
+    - target: {fileID: 3106974422048763659, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
+      propertyPath: StartTime
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 4231205348278362052, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
       propertyPath: m_SizeDelta.x

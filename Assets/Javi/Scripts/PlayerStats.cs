@@ -39,4 +39,6 @@ public class PlayerStats : MonoBehaviour
         if (currentOxy > maxOxy)
             currentOxy = maxOxy;
     }
+
+    
 }
