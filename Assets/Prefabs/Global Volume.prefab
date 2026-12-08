@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6107408432976326571}
   - component: {fileID: 4895997523371628168}
-  m_Layer: 4
+  m_Layer: 0
   m_Name: Global Volume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
