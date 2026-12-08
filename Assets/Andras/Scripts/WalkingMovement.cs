@@ -6,13 +6,18 @@ public class WalkingMovement : MonoBehaviour
     private Rigidbody2D rb2d;
 
     public float speed = 8f;
+    private float currentSpeed;
     public float jumpHeight = 15f;
 
-    public float movement;
+    public Vector2 movement;
 
     [SerializeField] private Vector2 offset;
     [SerializeField]  private Vector2 boxSize;
     [SerializeField]  private LayerMask boxLayer;
+
+    private Vector2 smoothMovement;
+    private Vector2 smoothVelocity;
+    [SerializeField] private float accelerationTime;
 
     void Awake()
     {
@@ -21,7 +26,6 @@ public class WalkingMovement : MonoBehaviour
 
     void Update()
     {
-        rb2d.linearVelocityX = movement;
         if (transform.rotation != Quaternion.identity)
         {
             transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, 270 * Time.deltaTime);
@@ -30,7 +34,13 @@ public class WalkingMovement : MonoBehaviour
 
     public void Move(InputAction.CallbackContext ctx)
     {
-        movement = ctx.ReadValue<Vector2>().x * speed;
+        movement = ctx.ReadValue<Vector2>();
+    }
+
+    private void SetPlayerVelocity()
+    {
+        smoothMovement = Vector2.SmoothDamp(smoothMovement, movement, ref smoothVelocity, accelerationTime);
+        rb2d.linearVelocity = smoothMovement * speed;
     }
 
     public void Jump(InputAction.CallbackContext ctx)

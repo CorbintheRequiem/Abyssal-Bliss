@@ -14,6 +14,10 @@ public class MovementManager : MonoBehaviour
     [SerializeField]private Vector2 boxSize;
     [SerializeField]private LayerMask boxLayer;
 
+    public float waterJumpHeight;
+    public float waterGravity;
+    public float waterSpeed = 4f;
+
     private void Awake()
     {
         swimmingMovement = GetComponent<SwimmingMovement>();
@@ -46,7 +50,15 @@ public class MovementManager : MonoBehaviour
 
     public void SwitchToWalking()
     {
-        player.gravityScale = 5;
+        if (!thisSceneWalk)
+        {
+            player.gravityScale = waterGravity;
+            walkingMovement.jumpHeight = waterJumpHeight;
+            walkingMovement.speed = waterSpeed;
+        } else
+        {
+            player.gravityScale = 5;
+        }
         player.freezeRotation = true;
         swimmingMovement.enabled = false;
         walkingMovement.enabled = true;
