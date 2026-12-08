@@ -6,10 +6,10 @@ public class PlayerStats : MonoBehaviour
 {
     [Header("Bars")]
 
-    [Tooltip("Max health of Entity")] [Range(1, 100)] public float maxHealth;
+    [Tooltip("The maximum amount of health that Reggie has")] [Range(1, 100)] public float maxHealth;
     [HideInInspector] public float currentHealth;
 
-    [Tooltip("Max Oxygen of Entity")] [Range(0, 50)] public float maxOxy;
+    [Tooltip("The maximum amount of oxygen that Reggie has in his tank")] [Range(0, 50)] public float maxOxy;
     [HideInInspector] public float currentOxy;
 
     [Header("Combat")]
@@ -22,11 +22,6 @@ public class PlayerStats : MonoBehaviour
     [Tooltip("Amount of mula Entity has")] public int currency;
     [Tooltip("if Entity is Alive or not")] public bool isDead;
 
-    public void DeathScreen(string sceneName)
-    {
-        SceneManager.LoadScene(sceneName);
-    }
-
     private void Start()
     {
         currentHealth = maxHealth;
@@ -36,7 +31,7 @@ public class PlayerStats : MonoBehaviour
     private void Update()
     {
         if (currentHealth <= 0)
-            Destroy(gameObject);
+            SceneManager.LoadScene("Game Over");
 
         if (currentHealth > maxHealth)
             currentHealth = maxHealth;

@@ -18,6 +18,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Inside Base.unity
     guid: 3fe088a4daa56c74f8b15c525abaa466
   - enabled: 1
+    path: Assets/Scenes/Game Over.unity
+    guid: d2f5e0562e574394dae0e25ca11aaf25
+  - enabled: 0
     path: Assets/Andras/Test Scenes/AndrasWaterTestScene.unity
     guid: 4258703534849254cbd65fa3ee310a27
   m_configObjects:

@@ -167,16 +167,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5485954d14dfb9a4c8ead8edb0ded5b1, type: 3}
   m_Name: LiftGammaGain
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.LiftGammaGain
-  active: 0
+  active: 1
   lift:
     m_OverrideState: 1
-    m_Value: {x: 1, y: 0.9974948, z: 0.996906, w: 0}
+    m_Value: {x: 0.9555457, y: 0.9136082, z: 1, w: 0}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 0.556134, y: 0.62000984, z: 1, w: 0}
+    m_Value: {x: 0.81558305, y: 0.83812034, z: 1, w: 0}
   gain:
     m_OverrideState: 1
-    m_Value: {x: 0.72645587, y: 0.73346835, z: 1, w: 0}
+    m_Value: {x: 0.8701471, y: 1, z: 0.61419153, w: 0}
 --- !u!114 &-4756630995327673451
 MonoBehaviour:
   m_ObjectHideFlags: 3
