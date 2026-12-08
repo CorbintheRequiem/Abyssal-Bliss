@@ -65,6 +65,7 @@ public class GenerateGrid : MonoBehaviour
     private GameObject[] pipe8 = new GameObject[0];
     private GameObject[] pipe9 = new GameObject[0];
     private GameObject[] pipe10 = new GameObject[0];
+    public GameObject[] endPrefabs = new GameObject[10]; 
     public PipeArray2D allPipes;
     public bool generated = false;
 
@@ -114,42 +115,52 @@ public class GenerateGrid : MonoBehaviour
     void Update()
     {
         // Color In Pipes
+        // Red
         for (int i = 0; i < allPipes.pipeArrays[0].pipes.Count; i++)
         {
             allPipes.pipeArrays[0].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.red;
         }
+        // Orange
         for (int i = 0; i < allPipes.pipeArrays[1].pipes.Count; i++)
         {
             allPipes.pipeArrays[1].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.orange;
         }
+        // Yellow
         for (int i = 0; i < allPipes.pipeArrays[2].pipes.Count; i++)
         {
             allPipes.pipeArrays[2].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.yellow;
         }
+        // Lime
         for (int i = 0; i < allPipes.pipeArrays[3].pipes.Count; i++)
         {
             allPipes.pipeArrays[3].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.limeGreen;
         }
+        // Green
         for (int i = 0; i < allPipes.pipeArrays[4].pipes.Count; i++)
         {
             allPipes.pipeArrays[4].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.green;
         }
+        // Light Blue
         for (int i = 0; i < allPipes.pipeArrays[5].pipes.Count; i++)
         {
             allPipes.pipeArrays[5].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.lightBlue;
         }
+        // Blue
         for (int i = 0; i < allPipes.pipeArrays[6].pipes.Count; i++)
         {
             allPipes.pipeArrays[6].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.blue;
         }
+        // Cyan
         for (int i = 0; i < allPipes.pipeArrays[7].pipes.Count; i++)
         {
             allPipes.pipeArrays[7].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.cyan;
         }
+        // Magenta
         for (int i = 0; i < allPipes.pipeArrays[8].pipes.Count; i++)
         {
             allPipes.pipeArrays[8].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.magenta;
         }
+        // Purple
         for (int i = 0; i < allPipes.pipeArrays[9].pipes.Count; i++)
         {
             allPipes.pipeArrays[9].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.purple;
@@ -203,6 +214,8 @@ public class GenerateGrid : MonoBehaviour
             }
         }
         gameObject.GetComponent<GameManager>().ListEnds();
+        gameObject.GetComponent<GameManager>().UpdateRequirements();
+
     }
 
     // Branch off
@@ -317,13 +330,6 @@ public class GenerateGrid : MonoBehaviour
             }
 
         }
-        if (tries == 4)
-        {
-            if (allPipes.pipeArrays[i].pipes.Count < 2)
-            {
-                KillYourself(i);
-            }
-        }
 
     }
 
@@ -349,22 +355,4 @@ public class GenerateGrid : MonoBehaviour
         //allPipes.pipeArrays[i].pipes.Clear();
     }
 
-
-}
-
-
-
-
-// New Class
-public class UIHoverDetector : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler
-{
-    public void OnPointerEnter(PointerEventData eventData)
-    {
-        Debug.Log("Mouse entered UI: " + gameObject.name);
-    }
-
-    public void OnPointerExit(PointerEventData eventData)
-    {
-        Debug.Log("Mouse exited UI: " + gameObject.name);
-    }
 }

@@ -170,13 +170,13 @@ MonoBehaviour:
   active: 1
   lift:
     m_OverrideState: 1
-    m_Value: {x: 0.8608721, y: 0.8881418, z: 1, w: 0}
+    m_Value: {x: 1, y: 0.9974948, z: 0.996906, w: 0}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 0.8479898, y: 0.88599235, z: 1, w: 0}
+    m_Value: {x: 0.556134, y: 0.62000984, z: 1, w: 0}
   gain:
     m_OverrideState: 1
-    m_Value: {x: 0.88456285, y: 0.90841496, z: 1, w: 0}
+    m_Value: {x: 0.72645587, y: 0.73346835, z: 1, w: 0}
 --- !u!114 &-4756630995327673451
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -603,7 +603,7 @@ MonoBehaviour:
   active: 1
   redOutRedIn:
     m_OverrideState: 1
-    m_Value: 67
+    m_Value: 56
   redOutGreenIn:
     m_OverrideState: 1
     m_Value: 10
