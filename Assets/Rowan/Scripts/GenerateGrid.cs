@@ -75,13 +75,14 @@ public class GenerateGrid : MonoBehaviour
     private bool up = true;
     private bool down = true;
     private bool rerun = false;
-
+    public bool showcolor = false;
     // Debugging Values
     public int DirectionForSnaking;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
+        showcolor = false;
         GameObject[] gridlist = { Grid1, Grid2, Grid3, Grid4 };
         GameObject[][] pipeList = { pipe1, pipe2, pipe3, pipe4, pipe5, pipe6, pipe7, pipe8, pipe9, pipe10 };
         allPipes = new(pipeList);
@@ -114,61 +115,64 @@ public class GenerateGrid : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        // Color In Pipes
-        // Red
-        for (int i = 0; i < allPipes.pipeArrays[0].pipes.Count; i++)
+        if (showcolor)
         {
-            allPipes.pipeArrays[0].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.red;
-        }
-        // Orange
-        for (int i = 0; i < allPipes.pipeArrays[1].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[1].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.orange;
-        }
-        // Yellow
-        for (int i = 0; i < allPipes.pipeArrays[2].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[2].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.yellow;
-        }
-        // Lime
-        for (int i = 0; i < allPipes.pipeArrays[3].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[3].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.limeGreen;
-        }
-        // Green
-        for (int i = 0; i < allPipes.pipeArrays[4].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[4].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.green;
-        }
-        // Light Blue
-        for (int i = 0; i < allPipes.pipeArrays[5].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[5].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.lightBlue;
-        }
-        // Blue
-        for (int i = 0; i < allPipes.pipeArrays[6].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[6].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.blue;
-        }
-        // Cyan
-        for (int i = 0; i < allPipes.pipeArrays[7].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[7].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.cyan;
-        }
-        // Magenta
-        for (int i = 0; i < allPipes.pipeArrays[8].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[8].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.magenta;
-        }
-        // Purple
-        for (int i = 0; i < allPipes.pipeArrays[9].pipes.Count; i++)
-        {
-            allPipes.pipeArrays[9].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.purple;
-        }
-        if (generated)
+            // Color In Pipes
+            // Red
+            for (int i = 0; i < allPipes.pipeArrays[0].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[0].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.red;
+            }
+            // Orange
+            for (int i = 0; i < allPipes.pipeArrays[1].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[1].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.orange;
+            }
+            // Yellow
+            for (int i = 0; i < allPipes.pipeArrays[2].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[2].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.yellow;
+            }
+            // Lime
+            for (int i = 0; i < allPipes.pipeArrays[3].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[3].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.limeGreen;
+            }
+            // Green
+            for (int i = 0; i < allPipes.pipeArrays[4].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[4].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.green;
+            }
+            // Light Blue
+            for (int i = 0; i < allPipes.pipeArrays[5].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[5].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.lightBlue;
+            }
+            // Blue
+            for (int i = 0; i < allPipes.pipeArrays[6].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[6].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.blue;
+            }
+            // Cyan
+            for (int i = 0; i < allPipes.pipeArrays[7].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[7].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.cyan;
+            }
+            // Magenta
+            for (int i = 0; i < allPipes.pipeArrays[8].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[8].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.magenta;
+            }
+            // Purple
+            for (int i = 0; i < allPipes.pipeArrays[9].pipes.Count; i++)
+            {
+                allPipes.pipeArrays[9].pipes[i].transform.Find("Square").GetComponent<SpriteRenderer>().color = Color.purple;
+            }
+            if (generated)
             {
 
             }
+        }
 
     }
 
