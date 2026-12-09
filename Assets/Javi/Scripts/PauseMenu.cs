@@ -3,12 +3,15 @@ using UnityEngine.InputSystem;
 
 public class PauseMenu : MonoBehaviour
 {
+    public GameObject player;
+    private O2Timer timer;
     private bool _isPaused;
 
     [SerializeField] private GameObject _pauseMenu;
 
     public void Pause()
     {
+        timer.StopTimer();
         _isPaused = true;
         _pauseMenu.SetActive(true);
 
@@ -25,6 +28,7 @@ public class PauseMenu : MonoBehaviour
 
     public void Toggle()
     {
+        Debug.Log("Hello");
         _isPaused = !_isPaused;
         _pauseMenu.SetActive(_isPaused);
 

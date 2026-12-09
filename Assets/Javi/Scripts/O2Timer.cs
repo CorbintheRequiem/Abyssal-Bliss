@@ -1,4 +1,5 @@
 
+using JetBrains.Annotations;
 using System;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -7,8 +8,8 @@ using UnityEngine.UI;
 
 public class O2Timer : MonoBehaviour
 {
-    public float Speed;
-    public long StartTime;
+    private float Speed;
+    private long StartTime;
     public float OxygenAmount;
     public long currentTime;
     public float timeElapsed;
@@ -18,6 +19,10 @@ public class O2Timer : MonoBehaviour
     public bool start = false;
     public bool stop = false;
     public bool disableOnStart = false;
+    public long pauseBeginning;
+    public long pauseCurrent;
+    public long pauseElapsed;
+    public bool timerPaused = false;
     public Image ui;
     private void Awake()
     {
@@ -26,12 +31,27 @@ public class O2Timer : MonoBehaviour
             StartTimer();
         }
     }
+
+    public PauseMenu pauseMenu;
+
     public void StartTimer()
     {
         StartTime = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
         currentTime = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
         timerRunning = true;
         start = false;
+    }
+    public void PauseTimer()
+    {
+        timerRunning = false;
+        timerPaused = true;
+        pauseBeginning = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+
+    }
+    public void UnPauseTimer()
+    {
+        timerRunning = true;
+        timerPaused = false;
     }
     public void StopTimer()
     {
@@ -49,6 +69,13 @@ public class O2Timer : MonoBehaviour
         {
             StopTimer();
         }
+        if (timerPaused)
+        {
+            pauseCurrent = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+            pauseElapsed = pauseCurrent - pauseBeginning;
+            currentTime += pauseElapsed;
+            StartTime += pauseElapsed;
+        }
         if (timerRunning)
         {
             Debug.Log("Draining");
@@ -59,5 +86,9 @@ public class O2Timer : MonoBehaviour
             ui.GetComponent<Image>().fillAmount = percentage;
         }
 
+        if ( timeLeft <= 0)
+        {
+            SceneManager.LoadScene("Game Over");
+        }
     }
 }

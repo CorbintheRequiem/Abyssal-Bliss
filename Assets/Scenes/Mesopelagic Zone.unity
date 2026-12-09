@@ -646,6 +646,10 @@ PrefabInstance:
       propertyPath: accelerationTime
       value: 0.4
       objectReference: {fileID: 0}
+    - target: {fileID: 4880055335995029600, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Name
       value: Player
