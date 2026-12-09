@@ -122,7 +122,11 @@ public class GameManager : MonoBehaviour
                 rp--;
             }
         }
-        text.GetComponent<TextMeshProUGUI>().text = "Pipes Left: " + rp;
+        if (rp == 0)
+        {
+            CompleteGame();
+            Destroy(gameObject.transform.parent.gameObject);
+        }
         if (rp != previousRP)
         {
             dragging1 = false;
@@ -142,6 +146,10 @@ public class GameManager : MonoBehaviour
         Vector2 rmp = camera.ScreenToWorldPoint(mp);
         mouseBox.transform.position = rmp;
         //currentSquare = mouseBox.GetComponent<>
+    }
+    public void CompleteGame()
+    {
+
     }
 
     public void UpdateRequirements()

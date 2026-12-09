@@ -40,7 +40,10 @@ public class CSEND : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
+        if (grid == null)
+        {
+            Destroy(this.gameObject);
+        }
 
     }
 
