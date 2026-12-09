@@ -9,15 +9,11 @@ public class WalkingMovement : MonoBehaviour
     private float currentSpeed;
     public float jumpHeight = 15f;
 
-    public Vector2 movement;
+    public float movement;
 
     [SerializeField] private Vector2 offset;
     [SerializeField]  private Vector2 boxSize;
     [SerializeField]  private LayerMask boxLayer;
-
-    private Vector2 smoothMovement;
-    private Vector2 smoothVelocity;
-    [SerializeField] private float accelerationTime;
 
     void Awake()
     {
@@ -34,13 +30,7 @@ public class WalkingMovement : MonoBehaviour
 
     public void Move(InputAction.CallbackContext ctx)
     {
-        movement = ctx.ReadValue<Vector2>();
-    }
-
-    private void SetPlayerVelocity()
-    {
-        smoothMovement = Vector2.SmoothDamp(smoothMovement, movement, ref smoothVelocity, accelerationTime);
-        rb2d.linearVelocity = smoothMovement * speed;
+        movement = ctx.ReadValue<Vector2>().x;
     }
 
     public void Jump(InputAction.CallbackContext ctx)

@@ -113,7 +113,6 @@ GameObject:
   - component: {fileID: 2179962648467060202}
   - component: {fileID: 8899637446166488446}
   - component: {fileID: 7180373324886006012}
-  - component: {fileID: 1556123152826609749}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -488,8 +487,8 @@ MonoBehaviour:
   boxLayer:
     serializedVersion: 2
     m_Bits: 8
-  waterJumpHeight: 0
-  waterGravity: 0
+  waterJumpHeight: 6
+  waterGravity: 1
   waterSpeed: 4
 --- !u!114 &7180373324886006012
 MonoBehaviour:
@@ -505,33 +504,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   maxHealth: 10
   currentHealth: 0
-  Oxygen: 0
+  maxOxy: 5
+  currentOxy: 0
   damage: 0
   defence: 0
   currency: 0
   isDead: 0
-  o2Timer: {fileID: 0}
---- !u!114 &1556123152826609749
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8458434891934609876}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 437d040dd834ba84aa811799c3c7c22b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::O2Timer
-  Speed: 0
-  StartTime: 0
-  OxygenAmount: 0
-  currentTime: 0
-  timeElapsed: 0
-  timeLeft: 0
-  timerRunning: 0
-  percentage: 0
-  start: 0
-  stop: 0
-  disableOnStart: 0
-  ui: {fileID: 0}
