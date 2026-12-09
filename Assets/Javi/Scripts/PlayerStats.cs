@@ -38,6 +38,7 @@ public class PlayerStats : MonoBehaviour
         if (o2Timer.timeLeft <= 0)
         {
             Debug.Log("blublublub");
+
             SceneManager.LoadScene("Game Over");
         }
 
