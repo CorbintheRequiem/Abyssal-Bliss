@@ -1116,6 +1116,50 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 11500000, guid: e9f2b7bcba56b8545a6b7aee37413698, type: 3}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 11500000, guid: e9f2b7bcba56b8545a6b7aee37413698, type: 3}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 7180373324886006012, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: maxOxy
       value: 13.4
@@ -1147,7 +1191,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1400175815}
   m_SourcePrefab: {fileID: 100100000, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
 --- !u!1 &1198273283
 GameObject:
@@ -1342,6 +1389,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fbb8c40a56885249be0b9544642b79c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+--- !u!114 &1400175815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400175796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 437d040dd834ba84aa811799c3c7c22b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::O2Timer
+  Speed: 0
+  StartTime: 0
+  OxygenAmount: 3
+  currentTime: 0
+  timeElapsed: 0
+  timeLeft: 0
+  timerRunning: 0
+  percentage: 0
+  start: 0
+  stop: 0
+  disableOnStart: 0
+  ui: {fileID: 567266660}
 --- !u!1 &1461816610
 GameObject:
   m_ObjectHideFlags: 0
@@ -4809,12 +4880,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   maxHealth: 10
   currentHealth: 0
-  maxOxy: 12
-  currentOxy: 0
+  Oxygen: 0
   damage: 5
   defence: 0
   currency: 100000
   isDead: 0
+  o2Timer: {fileID: 0}
 --- !u!114 &1722498096
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5021,6 +5092,10 @@ PrefabInstance:
       objectReference: {fileID: 567266660}
     - target: {fileID: 3106974422048763659, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
       propertyPath: StartTime
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3106974422048763659, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
+      propertyPath: OxygenAmount
       value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 4231205348278362052, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
@@ -5211,7 +5286,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90.01
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3106974422048763659, guid: 56e2bc6d40394694aa5cba1e3aba4074, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

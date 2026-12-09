@@ -8,9 +8,7 @@ public class PlayerStats : MonoBehaviour
 
     [Tooltip("The maximum amount of health that Reggie has")] [Range(1, 100)] public float maxHealth;
     [HideInInspector] public float currentHealth;
-
-    [Tooltip("The maximum amount of oxygen that Reggie has in his tank")] [Range(0, 50)] public float maxOxy;
-    [HideInInspector] public float currentOxy;
+    public float Oxygen;
 
     [Header("Combat")]
 
@@ -24,20 +22,29 @@ public class PlayerStats : MonoBehaviour
 
     private void Start()
     {
-        currentHealth = maxHealth;
-        currentOxy = maxOxy;  
+        currentHealth = maxHealth;  
     }
+
+    public O2Timer o2Timer;
 
     private void Update()
     {
+        Oxygen = gameObject.GetComponent<O2Timer>().timeLeft;
         if (currentHealth <= 0)
+        {
             SceneManager.LoadScene("Game Over");
+        }
+
+        if (o2Timer.timeLeft <= 0)
+        {
+            Debug.Log("blublublub");
+            SceneManager.LoadScene("Game Over");
+        }
 
         if (currentHealth > maxHealth)
+        {
             currentHealth = maxHealth;
-
-        if (currentOxy > maxOxy)
-            currentOxy = maxOxy;
+        }
     }
 
     
