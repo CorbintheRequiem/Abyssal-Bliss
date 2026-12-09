@@ -460,12 +460,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WalkingMovement
   speed: 8
   jumpHeight: 15
-  movement: 0
+  movement: {x: 0, y: 0}
   offset: {x: 0, y: -1}
   boxSize: {x: 0.5, y: 0.1}
   boxLayer:
     serializedVersion: 2
     m_Bits: 8
+  accelerationTime: 0
 --- !u!114 &8899637446166488446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -486,6 +487,9 @@ MonoBehaviour:
   boxLayer:
     serializedVersion: 2
     m_Bits: 8
+  waterJumpHeight: 6
+  waterGravity: 1
+  waterSpeed: 4
 --- !u!114 &7180373324886006012
 MonoBehaviour:
   m_ObjectHideFlags: 0

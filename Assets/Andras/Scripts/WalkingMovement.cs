@@ -30,6 +30,7 @@ public class WalkingMovement : MonoBehaviour
         {
             transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, 270 * Time.deltaTime);
         }
+        SetPlayerVelocity();
     }
 
     public void Move(InputAction.CallbackContext ctx)
