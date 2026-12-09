@@ -74,9 +74,9 @@ public class MovementManager : MonoBehaviour
         {
             player.gravityScale = 0;
             player.freezeRotation = false;
-            swimmingMovement.enabled = true;
+            isWalking = false; 
             walkingMovement.enabled = false;
-            isWalking = false;
+            swimmingMovement.enabled = true;
         }
     }
 
