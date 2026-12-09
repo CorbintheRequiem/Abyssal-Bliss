@@ -12,6 +12,6 @@ public class StatsHUD : MonoBehaviour
     void Update()
     {
         healthbar.fillAmount = Stats.currentHealth / Stats.maxHealth;
-        oxybar.fillAmount = Stats.currentOxy / Stats.maxOxy;
+   
     }
 }
