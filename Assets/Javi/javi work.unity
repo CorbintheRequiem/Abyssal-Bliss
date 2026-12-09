@@ -369,6 +369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e9f2b7bcba56b8545a6b7aee37413698, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  player: {fileID: 0}
   _pauseMenu: {fileID: 1198273283}
 --- !u!114 &289222810
 MonoBehaviour:
@@ -1150,7 +1151,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Pause
+      value: Toggle
       objectReference: {fileID: 0}
     - target: {fileID: 4471734625350815210, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_ActionEvents.Array.data[19].m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -1410,7 +1411,12 @@ MonoBehaviour:
   start: 0
   stop: 0
   disableOnStart: 0
+  pauseBeginning: 0
+  pauseCurrent: 0
+  pauseElapsed: 0
+  timerPaused: 0
   ui: {fileID: 567266660}
+  pauseMenu: {fileID: 0}
 --- !u!1 &1461816610
 GameObject:
   m_ObjectHideFlags: 0
