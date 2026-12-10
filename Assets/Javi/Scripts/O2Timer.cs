@@ -53,7 +53,7 @@ public class O2Timer : MonoBehaviour
         timerRunning = true;
         timerPaused = false;
     }
-    public void StopTimer()
+    public void StopTimer(bool v)
     {
         timerRunning = false;
         stop = false;
@@ -91,5 +91,10 @@ public class O2Timer : MonoBehaviour
         {
             SceneManager.LoadScene("Game Over");
         }
+    }
+
+    private void StopTimer()
+    {
+        throw new NotImplementedException();
     }
 }
