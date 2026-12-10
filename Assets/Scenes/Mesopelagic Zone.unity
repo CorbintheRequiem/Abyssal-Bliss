@@ -642,40 +642,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: acceleration
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: accelerationTime
-      value: 0.05
-      objectReference: {fileID: 0}
-    - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: waterAccelerationTime
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4880055335995029600, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: m_Material
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: waterSpeed
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: waterGravity
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
-      propertyPath: waterJumpHeight
-      value: 5
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 6838094767472660527, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -69255,6 +69226,7 @@ GameObject:
   - component: {fileID: 2043966099}
   - component: {fileID: 2043966101}
   - component: {fileID: 2043966100}
+  - component: {fileID: 2043966102}
   m_Layer: 0
   m_Name: Pass Through Tilemap
   m_TagString: Untagged
@@ -70487,6 +70459,18 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!114 &2043966102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2043966098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c45d1df287b67c24f8841158979fa57b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CrackPipeSpawner
 --- !u!1 &2045111838
 GameObject:
   m_ObjectHideFlags: 0
