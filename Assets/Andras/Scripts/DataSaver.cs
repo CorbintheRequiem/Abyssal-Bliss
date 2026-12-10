@@ -1,8 +1,12 @@
+using Unity.VectorGraphics;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public static Vector2 oceanPosition;
+    public static Scene oceanLevel;
+    // Start is calle before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         
