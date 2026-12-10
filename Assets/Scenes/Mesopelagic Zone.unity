@@ -642,6 +642,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: accelerationTime
+      value: 0.025
+      objectReference: {fileID: 0}
     - target: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Name
       value: Player
