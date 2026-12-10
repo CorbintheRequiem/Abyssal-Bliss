@@ -63,11 +63,12 @@ public class MovementManager : MonoBehaviour
         swimmingMovement.enabled = false;
         walkingMovement.enabled = true;
         isWalking = true;
+        walkingMovement.movement = 0;
     }
 
     public void SwitchToSwimming(InputAction.CallbackContext ctx)
     {
-        if (walkingMovement.IsGrounded() && CantStartSwimming() || ctx.canceled)
+        if (walkingMovement.IsGrounded() || CantStartSwimming() || ctx.canceled)
             return;
 
         if (!thisSceneWalk)
@@ -77,6 +78,7 @@ public class MovementManager : MonoBehaviour
             isWalking = false; 
             walkingMovement.enabled = false;
             swimmingMovement.enabled = true;
+            swimmingMovement.smoothMovement = Vector2.zero;
         }
     }
 

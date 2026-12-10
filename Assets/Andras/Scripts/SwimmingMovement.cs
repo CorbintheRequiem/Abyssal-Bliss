@@ -13,7 +13,7 @@ public class SwimmingMovement : MonoBehaviour
     private float currentSpeed;
 
     public Vector2 movement;
-    private Vector2 smoothMovement;
+    public Vector2 smoothMovement;
     private Vector2 smoothVelocity;
     [SerializeField] private float accelerationTime;
 
@@ -24,6 +24,11 @@ public class SwimmingMovement : MonoBehaviour
     {
         rb2d = GetComponent<Rigidbody2D>();
         currentSpeed = speed;
+    }
+
+    private void Start()
+    {
+        smoothMovement = Vector2.zero;
     }
 
     private void FixedUpdate()

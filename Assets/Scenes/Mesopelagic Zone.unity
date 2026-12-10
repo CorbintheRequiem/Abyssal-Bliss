@@ -643,8 +643,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: acceleration
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: accelerationTime
-      value: 0.4
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2179962648467060202, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: waterAccelerationTime
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 4880055335995029600, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Material
@@ -653,6 +661,18 @@ PrefabInstance:
     - target: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: waterSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: waterGravity
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: waterJumpHeight
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6838094767472660527, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}

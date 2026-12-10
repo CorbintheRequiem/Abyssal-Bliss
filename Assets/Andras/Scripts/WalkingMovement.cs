@@ -9,7 +9,11 @@ public class WalkingMovement : MonoBehaviour
     private float currentSpeed;
     public float jumpHeight = 15f;
 
+    private float input;
     public float movement;
+    public float accelerationTime;
+    public float waterAccelerationTime;
+
 
     [SerializeField] private Vector2 offset;
     [SerializeField]  private Vector2 boxSize;
@@ -22,16 +26,32 @@ public class WalkingMovement : MonoBehaviour
 
     void Update()
     {
-        rb2d.linearVelocityX = movement * speed;
         if (transform.rotation != Quaternion.identity)
         {
             transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, 270 * Time.deltaTime);
         }
+        SetVelocity();
     }
 
     public void Move(InputAction.CallbackContext ctx)
     {
-        movement = ctx.ReadValue<Vector2>().x;
+        input = ctx.ReadValue<Vector2>().x;
+    }
+
+    private void SetVelocity()
+    {
+        float accTime;
+        float currentVelocity = 0f;
+        if (!IsGrounded())
+        {
+            accTime = waterAccelerationTime;
+        } 
+        else
+        {
+            accTime = accelerationTime;
+        }
+        movement = Mathf.SmoothDamp(movement, input, ref currentVelocity, accTime);
+        rb2d.linearVelocityX = movement * speed;
     }
 
     public void Jump(InputAction.CallbackContext ctx)
