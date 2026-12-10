@@ -13,6 +13,7 @@ public class WalkingMovement : MonoBehaviour
     public float movement;
     public float accelerationTime;
     public float waterAccelerationTime;
+    private float Acc;
 
 
     [SerializeField] private Vector2 offset;
@@ -42,6 +43,7 @@ public class WalkingMovement : MonoBehaviour
     {
         float accTime;
         float currentVelocity = 0f;
+
         if (!IsGrounded())
         {
             accTime = waterAccelerationTime;
@@ -50,6 +52,7 @@ public class WalkingMovement : MonoBehaviour
         {
             accTime = accelerationTime;
         }
+
         movement = Mathf.SmoothDamp(movement, input, ref currentVelocity, accTime);
         rb2d.linearVelocityX = movement * speed;
     }
