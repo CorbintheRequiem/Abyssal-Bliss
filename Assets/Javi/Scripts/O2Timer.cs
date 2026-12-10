@@ -61,6 +61,7 @@ public class O2Timer : MonoBehaviour
     }
     private void Update()
     {
+
         if (start)
         {
             StartTimer();

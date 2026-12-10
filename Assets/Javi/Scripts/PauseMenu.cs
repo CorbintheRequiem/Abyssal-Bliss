@@ -11,7 +11,7 @@ public class PauseMenu : MonoBehaviour
 
     public void Pause()
     {
-        timer.StopTimer();
+
         _isPaused = true;
         _pauseMenu.SetActive(true);
 
@@ -28,7 +28,7 @@ public class PauseMenu : MonoBehaviour
 
     public void Toggle()
     {
-        Debug.Log("Hello");
+
         _isPaused = !_isPaused;
         _pauseMenu.SetActive(_isPaused);
 
