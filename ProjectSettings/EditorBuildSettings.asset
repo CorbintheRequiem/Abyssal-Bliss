@@ -26,5 +26,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Pump Station.unity
     guid: 2aa7ae7ef0483994e82bfcaea817db10
+  - enabled: 1
+    path: Assets/Scenes/Ocean Layers/Abyssopelagic Zone.unity
+    guid: 50abb7fb7ebda0b4586d66e3127db5e4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
