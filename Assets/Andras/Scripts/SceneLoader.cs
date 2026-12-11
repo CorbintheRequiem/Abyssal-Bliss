@@ -18,7 +18,7 @@ public class SceneLoader : MonoBehaviour
             SceneManager.LoadScene(sceneName);
         } else
         {
-            //SceneManager.LoadScene(DataSaver.oceanLevel.name);
+            SceneManager.LoadScene(DataSaver.oceanLevel.name);
         }
 
     }
