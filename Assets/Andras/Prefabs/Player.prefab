@@ -114,6 +114,7 @@ GameObject:
   - component: {fileID: 8899637446166488446}
   - component: {fileID: 7180373324886006012}
   - component: {fileID: 7315713727152524825}
+  - component: {fileID: -8765899219383950537}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -540,3 +541,15 @@ MonoBehaviour:
   timerPaused: 0
   ui: {fileID: 0}
   pauseMenu: {fileID: 0}
+--- !u!114 &-8765899219383950537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8458434891934609876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53bda2b1e48cc0f499c10cea9b4eea36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DataSaver
