@@ -672,6 +672,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Global Volume
       objectReference: {fileID: 0}
+    - target: {fileID: 4895997523371628168, guid: c0e1be859406ef64e8baa3028ca611ed, type: 3}
+      propertyPath: m_IsGlobal
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6107408432976326571, guid: c0e1be859406ef64e8baa3028ca611ed, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.6930804
