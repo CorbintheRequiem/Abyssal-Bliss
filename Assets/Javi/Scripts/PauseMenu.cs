@@ -10,6 +10,8 @@ public class PauseMenu : MonoBehaviour
 
     [SerializeField] private GameObject _pauseMenu;
 
+    public O2Timer O2Timer;
+
     public void Pause()
     {
 
@@ -18,7 +20,7 @@ public class PauseMenu : MonoBehaviour
 
         Time.timeScale = 0;
 
-        o2.StopTimer(true);
+        o2.TimerStop();
     }
 
     public void Resume()
@@ -29,14 +31,14 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 1;
     }
 
-    public void Toggle()
+    public void Toggle(InputAction.CallbackContext ctx)
     {
 
         _isPaused = !_isPaused;
         _pauseMenu.SetActive(_isPaused);
 
         Time.timeScale = _isPaused ? 0 : 1;
-
+        O2Timer.timerPaused = true;
     }
 
     public void Quit()

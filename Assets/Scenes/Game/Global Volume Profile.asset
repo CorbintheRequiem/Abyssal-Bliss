@@ -170,13 +170,13 @@ MonoBehaviour:
   active: 1
   lift:
     m_OverrideState: 1
-    m_Value: {x: 0.92551374, y: 0.92213976, z: 1, w: 0}
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
   gamma:
     m_OverrideState: 1
-    m_Value: {x: 0.89141464, y: 0.9388897, z: 1, w: -0.5954465}
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
   gain:
     m_OverrideState: 1
-    m_Value: {x: 0.886251, y: 0.9348847, z: 1, w: 0}
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
 --- !u!114 &-4756630995327673451
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -649,13 +649,13 @@ MonoBehaviour:
     m_Value: 0
   colorFilter:
     m_OverrideState: 0
-    m_Value: {r: 0, g: 1, b: 0.500121, a: 1}
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
   hueShift:
     m_OverrideState: 1
-    m_Value: -2
+    m_Value: 0
   saturation:
     m_OverrideState: 1
-    m_Value: 13
+    m_Value: 0
 --- !u!114 &5936248541625375957
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -677,7 +677,7 @@ MonoBehaviour:
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.234
+    m_Value: 0.114
   smoothness:
     m_OverrideState: 1
     m_Value: 0.352
@@ -780,16 +780,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5e1dc532bcb41949b58bc4f2abfbb7e, type: 3}
   m_Name: LensDistortion
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.LensDistortion
-  active: 1
+  active: 0
   intensity:
     m_OverrideState: 1
-    m_Value: 0.15
+    m_Value: 0.5
   xMultiplier:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0.774
   yMultiplier:
     m_OverrideState: 1
-    m_Value: 1
+    m_Value: 0.805
   center:
     m_OverrideState: 1
     m_Value: {x: 0.5, y: 0.5}
