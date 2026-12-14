@@ -7,6 +7,8 @@ public class MovementManager : MonoBehaviour
     public bool thisSceneWalk;
     public SwimmingMovement swimmingMovement;
     public WalkingMovement walkingMovement;
+    public GameObject dataSaver;
+    public DataSaver ds; 
 
     private Rigidbody2D player;
 
@@ -23,6 +25,8 @@ public class MovementManager : MonoBehaviour
         swimmingMovement = GetComponent<SwimmingMovement>();
         walkingMovement = GetComponent<WalkingMovement>();
         player = GetComponent<Rigidbody2D>();
+        dataSaver = GameObject.Find("DataSaver");
+        ds = dataSaver.GetComponent<DataSaver>();
     }
 
     private void Start()
@@ -31,6 +35,8 @@ public class MovementManager : MonoBehaviour
         {
             SwitchToWalking();
         }
+        if ()
+        player.transform.position = ds.savedPosition;
     }
 
     private void Update()

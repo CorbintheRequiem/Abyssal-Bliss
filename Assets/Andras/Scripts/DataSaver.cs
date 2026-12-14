@@ -1,39 +1,24 @@
-using Unity.VectorGraphics;
-using Unity.VisualScripting;
+using System;
+using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using Scene = UnityEngine.SceneManagement.Scene;
 
 public class DataSaver : MonoBehaviour
 {
-    public static Vector2 oceanPosition;
-    public static UnityEngine.SceneManagement.Scene oceanLevel;
-    public static Scene Mesopelagic;
-    public  static Scene Abyssopelagic;
-    public static Scene Hadalpelagic;
-    public Vector2 stuff;
-    public Scene scene;
+    public GameObject player;
+    public SceneLoader sceneloader;
+
+    [SerializeField] public String savedScene;
+    public Vector2 savedPosition;
     
-    // Start is calle before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
-        Mesopelagic = SceneManager.GetSceneByName("Mesopelagic Zone");
-        Abyssopelagic = SceneManager.GetSceneByName("Abyssopelagic Zone");
-        Hadalpelagic = SceneManager.GetSceneByName("Hadalpelagic");
-        oceanPosition = transform.position;
+        DontDestroyOnLoad(this.gameObject);
     }
 
-    // Update is called once per frame
-    void Update()
+    public void SaveScene()
     {
-        if (SceneManager.GetActiveScene() == Mesopelagic || SceneManager.GetActiveScene() == Abyssopelagic || SceneManager.GetActiveScene() == Hadalpelagic)
-        {
-            Debug.Log("Updating");
-            oceanLevel = SceneManager.GetActiveScene();
-            scene = oceanLevel;
-            Debug.Log(oceanLevel.name);
-            oceanPosition = transform.position;
-            Debug.Log(oceanPosition);
-        }
+        savedPosition = player.transform.position;
+        savedScene = player.scene.name;
     }
 }

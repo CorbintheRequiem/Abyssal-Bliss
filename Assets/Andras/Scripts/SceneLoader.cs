@@ -4,22 +4,25 @@ using UnityEngine.SceneManagement;
 public class SceneLoader : MonoBehaviour
 {
     public string sceneName;
-    private GameObject player;
+    public GameObject dataSaver;
+    public DataSaver ds;
+    public bool interiorScene;
 
-    void Awake()
+    private void Awake()
     {
-
+        dataSaver = GameObject.Find("DataSaver");
+        ds = dataSaver.GetComponent<DataSaver>();
     }
+
     public void LoadScene()
     {
-        Debug.Log("Loading");
-        if (SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Mesopelagic Zone") || SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Abyssopelagic Zone") || SceneManager.GetActiveScene() == SceneManager.GetSceneByName("Hadalpelagic Zone"))
+        if (interiorScene)
         {
-            SceneManager.LoadScene(sceneName);
+            SceneManager.LoadScene(ds.savedScene);
         } else
         {
-            SceneManager.LoadScene(DataSaver.oceanLevel.name);
+            ds.SaveScene();
+            SceneManager.LoadScene(sceneName);
         }
-
     }
 }

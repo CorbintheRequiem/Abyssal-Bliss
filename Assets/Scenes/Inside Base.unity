@@ -152,6 +152,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
   sceneName: Start screen
+  dataSaver: {fileID: 0}
+  interiorScene: 0
 --- !u!114 &210141022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1429,6 +1431,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
   sceneName: Mesopelagic Zone
+  dataSaver: {fileID: 0}
+  interiorScene: 1
 --- !u!114 &992679274
 MonoBehaviour:
   m_ObjectHideFlags: 0
