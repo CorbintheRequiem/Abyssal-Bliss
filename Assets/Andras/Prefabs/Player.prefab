@@ -476,7 +476,7 @@ MonoBehaviour:
   speed: 8
   jumpHeight: 15
   movement: 0
-  accelerationTime: 0.05
+  accelerationTime: 0.025
   waterAccelerationTime: 0.2
   offset: {x: 0, y: -1}
   boxSize: {x: 0.8, y: 0.1}
