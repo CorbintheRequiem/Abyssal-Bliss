@@ -424,7 +424,19 @@ MonoBehaviour:
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
   - m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 28da83b5-6fd7-4e96-a1d6-a31d3fb78d96
     m_ActionName: 'UI/Pause[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 0
@@ -539,6 +551,7 @@ MonoBehaviour:
   pauseCurrent: 0
   pauseElapsed: 0
   timerPaused: 0
+  prevpause: 0
   ui: {fileID: 0}
   pauseMenu: {fileID: 0}
 --- !u!114 &-8765899219383950537
@@ -553,3 +566,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 53bda2b1e48cc0f499c10cea9b4eea36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DataSaver
+  stuff: {x: 0, y: 0}
+  scene: {}

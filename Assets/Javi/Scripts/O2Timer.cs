@@ -3,6 +3,7 @@ using JetBrains.Annotations;
 using System;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -23,6 +24,7 @@ public class O2Timer : MonoBehaviour
     public long pauseCurrent;
     public long pauseElapsed;
     public bool timerPaused = false;
+    public bool prevpause = false;
     public Image ui;
     private void Awake()
     {
@@ -36,65 +38,44 @@ public class O2Timer : MonoBehaviour
 
     public void StartTimer()
     {
-        StartTime = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-        currentTime = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
+        timeElapsed = 0;
         timerRunning = true;
         start = false;
     }
     public void PauseTimer()
     {
-        timerRunning = false;
         timerPaused = true;
-        pauseBeginning = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-
     }
     public void UnPauseTimer()
     {
-        timerRunning = true;
-        timerPaused = false;
+
     }
-    public void StopTimer(bool v)
+    public void TimerStop()
     {
-        timerRunning = false;
         stop = false;
-        ui.GetComponent<Image>().fillAmount = 1;
+        timerRunning = false;
     }
     private void Update()
     {
-
+        if (stop == true)
+        {
+            TimerStop();
+        }
         if (start)
         {
             StartTimer();
         }
-        if (stop)
+        if (timerRunning && !timerPaused)
         {
-            StopTimer();
+            timeElapsed += Time.deltaTime;
         }
-        if (timerPaused)
-        {
-            pauseCurrent = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-            pauseElapsed = pauseCurrent - pauseBeginning;
-            currentTime += pauseElapsed;
-            StartTime += pauseElapsed;
-        }
-        if (timerRunning)
-        {
-            Debug.Log("Draining");
-            currentTime = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-            timeElapsed = Mathf.Floor((currentTime - StartTime) / 1000);
-            timeLeft = OxygenAmount - timeElapsed;
-            percentage = (timeLeft / OxygenAmount);
-            ui.GetComponent<Image>().fillAmount = percentage;
-        }
-
-        if ( timeLeft <= 0)
-        {
-            SceneManager.LoadScene("Game Over");
-        }
+        timeLeft = OxygenAmount - timeElapsed;
+        percentage = (timeLeft / OxygenAmount);
+        ui.fillAmount = percentage;
     }
 
     private void StopTimer()
     {
-        throw new NotImplementedException();
+
     }
 }
