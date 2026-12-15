@@ -35,7 +35,6 @@ public class MovementManager : MonoBehaviour
         {
             SwitchToWalking();
         }
-        if ()
         player.transform.position = ds.savedPosition;
     }
 
