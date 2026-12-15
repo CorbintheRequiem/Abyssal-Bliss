@@ -28,7 +28,6 @@ public class O2Timer : MonoBehaviour
     public Image ui;
     private void Awake()
     {
-        timeLeft = OxygenAmount;
         if (!disableOnStart)
         {
             StartTimer();

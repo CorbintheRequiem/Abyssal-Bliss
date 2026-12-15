@@ -35,7 +35,7 @@ public class PlayerStats : MonoBehaviour
             SceneManager.LoadScene("Game Over");
         }
 
-        if (Oxygen <= 0)
+        if (o2Timer.timeLeft <= 0)
         {
             Debug.Log("blublublub");
 
