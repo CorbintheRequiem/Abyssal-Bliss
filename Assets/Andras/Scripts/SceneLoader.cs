@@ -4,9 +4,9 @@ using UnityEngine.SceneManagement;
 public class SceneLoader : MonoBehaviour
 {
     public string sceneName;
-    private GameObject dataSaver;
+    public GameObject dataSaver;
     public DataSaver ds;
-    public EachSceneManager sceneManager;
+    public bool interiorScene;
 
     private void Awake()
     {
@@ -16,7 +16,7 @@ public class SceneLoader : MonoBehaviour
 
     public void LoadScene()
     {
-        if (sceneManager.interiorScene)
+        if (interiorScene)
         {
             SceneManager.LoadScene(ds.savedScene);
         } else

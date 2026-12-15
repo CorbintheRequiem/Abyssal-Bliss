@@ -8,21 +8,12 @@ public class DataSaver : MonoBehaviour
     public GameObject player;
     public SceneLoader sceneloader;
 
-    private static DataSaver _dataSaver;
-
     [SerializeField] public String savedScene;
     public Vector2 savedPosition;
     
     void Awake()
     {
-        if (_dataSaver == null)
-        {
-            _dataSaver = this;
-            DontDestroyOnLoad(this.gameObject);
-        } else
-        {
-            Destroy(gameObject);
-        }
+        DontDestroyOnLoad(this.gameObject);
     }
 
     public void SaveScene()

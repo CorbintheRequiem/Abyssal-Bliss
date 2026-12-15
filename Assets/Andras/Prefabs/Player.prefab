@@ -482,11 +482,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 474074b73238e8c48911f209d55dee89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementManager
+  thisSceneWalk: 0
   swimmingMovement: {fileID: 7022594578081260438}
   walkingMovement: {fileID: 2179962648467060202}
-  dataSaver: {fileID: 0}
-  ds: {fileID: 0}
-  sceneManager: {fileID: 0}
   offset: {x: 0, y: -1.5}
   boxSize: {x: 0.5, y: 1.5}
   boxLayer:
@@ -540,6 +538,5 @@ MonoBehaviour:
   pauseCurrent: 0
   pauseElapsed: 0
   timerPaused: 0
-  prevpause: 0
   ui: {fileID: 0}
   pauseMenu: {fileID: 0}
