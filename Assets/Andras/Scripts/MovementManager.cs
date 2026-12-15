@@ -4,15 +4,13 @@ using UnityEngine.InputSystem;
 public class MovementManager : MonoBehaviour
 {
     private bool isWalking;
+    public bool thisSceneWalk;
     public SwimmingMovement swimmingMovement;
     public WalkingMovement walkingMovement;
-
     public GameObject dataSaver;
-    public DataSaver ds;
-    public EachSceneManager sceneManager;
+    public DataSaver ds; 
 
     private Rigidbody2D player;
-    public Camera camera;
 
     [SerializeField]private Vector2 offset;
     [SerializeField]private Vector2 boxSize;
@@ -33,16 +31,11 @@ public class MovementManager : MonoBehaviour
 
     private void Start()
     {
-        if (sceneManager.thisSceneWalk)
+        if (thisSceneWalk)
         {
             SwitchToWalking();
         }
-
-        if (!sceneManager.interiorScene)
-        {
-            player.transform.position = ds.savedPosition;
-            camera.transform.position = ds.savedPosition;
-        }
+        player.transform.position = ds.savedPosition;
     }
 
     private void Update()
@@ -62,7 +55,7 @@ public class MovementManager : MonoBehaviour
 
     public void SwitchToWalking()
     {
-        if (!sceneManager.thisSceneWalk)
+        if (!thisSceneWalk)
         {
             player.gravityScale = waterGravity;
             walkingMovement.jumpHeight = waterJumpHeight;
@@ -83,7 +76,7 @@ public class MovementManager : MonoBehaviour
         if (walkingMovement.IsGrounded() || CantStartSwimming() || ctx.canceled)
             return;
 
-        if (!sceneManager.thisSceneWalk)
+        if (!thisSceneWalk)
         {
             player.gravityScale = 0;
             player.freezeRotation = false;
