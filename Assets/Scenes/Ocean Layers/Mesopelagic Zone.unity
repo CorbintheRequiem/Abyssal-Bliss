@@ -406,6 +406,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 7886278495513006353, guid: 28b1f6858c9e9e3419ca8590325040b6, type: 3}
+      propertyPath: sceneManager
+      value: 
+      objectReference: {fileID: 2063092467}
     - target: {fileID: 7976866201873839311, guid: 28b1f6858c9e9e3419ca8590325040b6, type: 3}
       propertyPath: m_Name
       value: Pump Station (1)
@@ -466,7 +470,11 @@ PrefabInstance:
     - target: {fileID: 8706407823648918853, guid: fb9fbc88a7716be4e8b404d0b6fe12ee, type: 3}
       propertyPath: dataSaver
       value: 
-      objectReference: {fileID: 1538243}
+      objectReference: {fileID: 0}
+    - target: {fileID: 8706407823648918853, guid: fb9fbc88a7716be4e8b404d0b6fe12ee, type: 3}
+      propertyPath: sceneManager
+      value: 
+      objectReference: {fileID: 2063092467}
     - target: {fileID: 8960685421250826711, guid: fb9fbc88a7716be4e8b404d0b6fe12ee, type: 3}
       propertyPath: m_Name
       value: Base
@@ -647,9 +655,17 @@ PrefabInstance:
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: camera
+      value: 
+      objectReference: {fileID: 89490213}
+    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: dataSaver
       value: 
-      objectReference: {fileID: 1538243}
+      objectReference: {fileID: 0}
+    - target: {fileID: 8899637446166488446, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: sceneManager
+      value: 
+      objectReference: {fileID: 2063092467}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -741,6 +757,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7886278495513006353, guid: 28b1f6858c9e9e3419ca8590325040b6, type: 3}
+      propertyPath: sceneManager
+      value: 
+      objectReference: {fileID: 2063092467}
     - target: {fileID: 7976866201873839311, guid: 28b1f6858c9e9e3419ca8590325040b6, type: 3}
       propertyPath: m_Name
       value: Pump Station
@@ -70557,6 +70577,52 @@ Transform:
   - {fileID: 2043966099}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2063092466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2063092468}
+  - component: {fileID: 2063092467}
+  m_Layer: 0
+  m_Name: EachSceneManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2063092467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2063092466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db3dc866ea5de984f9eca73b04833ba6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EachSceneManager
+  thisSceneWalk: 0
+  interiorScene: 0
+--- !u!4 &2063092468
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2063092466}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.8646, y: 3.50545, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -70571,3 +70637,4 @@ SceneRoots:
   - {fileID: 345643251}
   - {fileID: 1843178338}
   - {fileID: 1538244}
+  - {fileID: 2063092468}
