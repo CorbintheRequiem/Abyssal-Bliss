@@ -20,7 +20,7 @@ public class PlayerStats : MonoBehaviour
     [Tooltip("Amount of mula Entity has")] public int currency;
     [Tooltip("if Entity is Alive or not")] public bool isDead;
 
-    private void Start()
+    private void Awake()
     {
         currentHealth = maxHealth;  
     }
