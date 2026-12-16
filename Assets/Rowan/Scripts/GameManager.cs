@@ -6,6 +6,7 @@ using Unity.AI.Navigation.LowLevel;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -47,6 +48,8 @@ public class GameManager : MonoBehaviour
 
 
     // Other
+    public GameObject player;
+    public GameObject ds;
     private GenerateGrid gg;
     public List<GameObject> ends = new();
 
@@ -57,6 +60,8 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
+        player = GameObject.Find("Main Camera");
+        ds = GameObject.Find("DataSaver");
         cursor = GameObject.Find("CursorCircle");
         co = cursor.GetComponent<CursorOverlapFeedback>();
         camera = Camera.main;
@@ -124,6 +129,8 @@ public class GameManager : MonoBehaviour
         }
         if (rp == 0)
         {
+            player.GetComponent<PlayerStats>().objectives--;
+            SceneManager.LoadScene(player.GetComponent<SceneLoader>().sceneName);
             CompleteGame();
             Destroy(gameObject.transform.parent.gameObject);
         }

@@ -26,7 +26,7 @@ public class PlayerStats : MonoBehaviour
     }
 
     public O2Timer o2Timer;
-
+    public float objectives;
     private void Update()
     {
         Oxygen = gameObject.GetComponent<O2Timer>().timeLeft;
