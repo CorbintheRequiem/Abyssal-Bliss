@@ -112,7 +112,7 @@ GameObject:
   - component: {fileID: 7022594578081260438}
   - component: {fileID: 2179962648467060202}
   - component: {fileID: 8899637446166488446}
-  - component: {fileID: 7180373324886006012}
+  - component: {fileID: 8576723047604833686}
   - component: {fileID: 7315713727152524825}
   m_Layer: 0
   m_Name: Player
@@ -485,6 +485,8 @@ MonoBehaviour:
   thisSceneWalk: 0
   swimmingMovement: {fileID: 7022594578081260438}
   walkingMovement: {fileID: 2179962648467060202}
+  dataSaver: {fileID: 0}
+  ds: {fileID: 0}
   offset: {x: 0, y: -1.5}
   boxSize: {x: 0.5, y: 1.5}
   boxLayer:
@@ -493,7 +495,7 @@ MonoBehaviour:
   waterJumpHeight: 5
   waterGravity: 0.5
   waterSpeed: 5
---- !u!114 &7180373324886006012
+--- !u!114 &8576723047604833686
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -512,7 +514,7 @@ MonoBehaviour:
   defence: 0
   currency: 0
   isDead: 0
-  o2Timer: {fileID: 0}
+  o2Timer: {fileID: 7315713727152524825}
 --- !u!114 &7315713727152524825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -538,5 +540,6 @@ MonoBehaviour:
   pauseCurrent: 0
   pauseElapsed: 0
   timerPaused: 0
+  prevpause: 0
   ui: {fileID: 0}
   pauseMenu: {fileID: 0}
