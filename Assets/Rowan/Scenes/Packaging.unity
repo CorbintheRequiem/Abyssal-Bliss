@@ -133,6 +133,8 @@ GameObject:
   - component: {fileID: 894696517}
   - component: {fileID: 894696516}
   - component: {fileID: 894696521}
+  - component: {fileID: 894696523}
+  - component: {fileID: 894696522}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -288,8 +290,91 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PumpStationInteractable
   gamePrefab: {fileID: 7579305137791565750, guid: eac4666a2e4d9024b8dd5e545ffa7e63, type: 3}
   ogPosition: {fileID: 7579305137791565750, guid: eac4666a2e4d9024b8dd5e545ffa7e63, type: 3}
+--- !u!114 &894696522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 894696515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fbb8c40a56885249be0b9544642b79c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  maxHealth: 1
+  currentHealth: 0
+  Oxygen: 0
+  damage: 0
+  defence: 0
+  currency: 0
+  isDead: 0
+  o2Timer: {fileID: 0}
+  objectives: 0
+--- !u!114 &894696523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 894696515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999dfe54613c2c41896f5838a8eda53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
+  sceneName: Mesopelagic Zone
+  ds: {fileID: 0}
+  sceneManager: {fileID: 1068996167}
+--- !u!1 &1068996166
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1068996168}
+  - component: {fileID: 1068996167}
+  m_Layer: 0
+  m_Name: EachSceneManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1068996167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1068996166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db3dc866ea5de984f9eca73b04833ba6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EachSceneManager
+  thisSceneWalk: 0
+  interiorScene: 1
+--- !u!4 &1068996168
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1068996166}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -139.76627, y: -51.9345, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 894696520}
+  - {fileID: 1068996168}
