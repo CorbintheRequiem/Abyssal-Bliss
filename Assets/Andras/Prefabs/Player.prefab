@@ -482,11 +482,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 474074b73238e8c48911f209d55dee89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementManager
-  thisSceneWalk: 0
   swimmingMovement: {fileID: 7022594578081260438}
   walkingMovement: {fileID: 2179962648467060202}
-  dataSaver: {fileID: 0}
   ds: {fileID: 0}
+  sceneManager: {fileID: 0}
   offset: {x: 0, y: -1.5}
   boxSize: {x: 0.5, y: 1.5}
   boxLayer:
@@ -515,6 +514,7 @@ MonoBehaviour:
   currency: 0
   isDead: 0
   o2Timer: {fileID: 7315713727152524825}
+  objectives: 0
 --- !u!114 &7315713727152524825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -527,7 +527,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 437d040dd834ba84aa811799c3c7c22b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::O2Timer
-  OxygenAmount: 10
+  OxygenAmount: 60
   currentTime: 0
   timeElapsed: 0
   timeLeft: 0

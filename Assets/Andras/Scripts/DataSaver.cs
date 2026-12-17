@@ -1,4 +1,6 @@
+using NUnit.Framework;
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -10,9 +12,12 @@ public class DataSaver : MonoBehaviour
 
     [SerializeField] public String savedScene;
     public Vector2 savedPosition;
+    public List<GameObject> ZonePipes = new();
+    private GameObject crackList;
     
     void Awake()
     {
+
         if (_dataSaver == null)
         {
             _dataSaver = this;
@@ -28,6 +33,15 @@ public class DataSaver : MonoBehaviour
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         player = GameObject.Find("Player");
+        crackList = GameObject.Find("Cracks");
+        if (crackList != null)
+        {
+            foreach (Transform child in crackList.transform)
+            {
+                ZonePipes.Add(child.gameObject);
+            }
+        }
+
     }
 
     private void OnDisable()
