@@ -1044,6 +1044,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7315713727152524825, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
+      propertyPath: OxygenAmount
+      value: Infinity
+      objectReference: {fileID: 0}
     - target: {fileID: 8458434891934609876, guid: bf34f2c95cfa13a41a7089296727db56, type: 3}
       propertyPath: m_Name
       value: Player
