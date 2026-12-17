@@ -114,6 +114,7 @@ GameObject:
   - component: {fileID: 8899637446166488446}
   - component: {fileID: 8576723047604833686}
   - component: {fileID: 7315713727152524825}
+  - component: {fileID: 1192664211261042073}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -515,6 +516,7 @@ MonoBehaviour:
   isDead: 0
   o2Timer: {fileID: 7315713727152524825}
   objectives: 0
+  days: 0
 --- !u!114 &7315713727152524825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -543,3 +545,25 @@ MonoBehaviour:
   prevpause: 0
   ui: {fileID: 0}
   pauseMenu: {fileID: 0}
+--- !u!95 &1192664211261042073
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8458434891934609876}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7d376d35fc6d5d645a6e806fc8b54f4f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
