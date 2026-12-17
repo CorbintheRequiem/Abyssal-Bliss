@@ -1,3 +1,4 @@
+using Unity.Android.Gradle;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -23,6 +24,11 @@ public class SceneLoader : MonoBehaviour
         {
             ds.SaveScene();
             SceneManager.LoadScene(sceneName);
+
+            if (sceneName == "Packaging")
+            {   
+                gameObject.SetActive(false);
+            }
         }
     }
 }
