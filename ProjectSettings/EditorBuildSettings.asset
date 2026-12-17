@@ -8,27 +8,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Start screen.unity
     guid: 218f24412d038a540a335c142306e5c9
-  - enabled: 0
-    path: Assets/Scenes/Game.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/Credits.unity
     guid: cf550bbd1935c7c47955600017969671
   - enabled: 1
-    path: Assets/Rowan/Scenes/Packaging.unity
-    guid: ef7fa862ed31b3d4dbd4921b63ae59b8
-  - enabled: 1
-    path: Assets/Scenes/Inside Base.unity
-    guid: 3fe088a4daa56c74f8b15c525abaa466
-  - enabled: 1
     path: Assets/Scenes/Game Over.unity
     guid: d2f5e0562e574394dae0e25ca11aaf25
-  - enabled: 0
-    path: Assets/Andras/Test Scenes/AndrasWaterTestScene.unity
-    guid: 4258703534849254cbd65fa3ee310a27
   - enabled: 1
-    path: Assets/Scenes/Pump Station.unity
-    guid: 2aa7ae7ef0483994e82bfcaea817db10
+    path: Assets/Scenes/Ocean Layers/Mesopelagic Zone.unity
+    guid: 29c795f2797623d40aa42299e656c078
   - enabled: 1
     path: Assets/Scenes/Ocean Layers/Abyssopelagic Zone.unity
     guid: 50abb7fb7ebda0b4586d66e3127db5e4
@@ -36,7 +24,13 @@ EditorBuildSettings:
     path: Assets/Scenes/Ocean Layers/Hadalpelagic.unity
     guid: 5a8bb7c82adf17e4f9bdbef2e09acea4
   - enabled: 1
-    path: Assets/Scenes/Ocean Layers/Mesopelagic Zone.unity
-    guid: 29c795f2797623d40aa42299e656c078
+    path: Assets/Scenes/Pump Station.unity
+    guid: 2aa7ae7ef0483994e82bfcaea817db10
+  - enabled: 1
+    path: Assets/Scenes/Inside Base.unity
+    guid: 3fe088a4daa56c74f8b15c525abaa466
+  - enabled: 1
+    path: Assets/Rowan/Scenes/Packaging.unity
+    guid: ef7fa862ed31b3d4dbd4921b63ae59b8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
