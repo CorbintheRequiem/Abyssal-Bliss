@@ -14,6 +14,7 @@ public class DataSaver : MonoBehaviour
     public Vector2 savedPosition;
     public List<GameObject> ZonePipes = new();
     private GameObject crackList;
+    public List<GameObject> ObjecivesList = new();
     
     void Awake()
     {
