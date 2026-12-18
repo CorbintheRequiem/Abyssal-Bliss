@@ -484,7 +484,6 @@ GameObject:
   - component: {fileID: 609722029}
   - component: {fileID: 609722028}
   - component: {fileID: 609722027}
-  - component: {fileID: 609722030}
   - component: {fileID: 609722031}
   m_Layer: 5
   m_Name: Restart
@@ -557,7 +556,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 609722030}
+      - m_Target: {fileID: 1638485323}
         m_TargetAssemblyTypeName: ButtonActions, Assembly-CSharp
         m_MethodName: Startbutton
         m_Mode: 5
@@ -619,19 +618,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 609722025}
   m_CullTransparentMesh: 1
---- !u!114 &609722030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 609722025}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aefb35f53933db040b4dbbac403a82fd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonActions
-  StartTime: 1
 --- !u!82 &609722031
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1015,7 +1001,6 @@ GameObject:
   - component: {fileID: 1227872590}
   - component: {fileID: 1227872589}
   - component: {fileID: 1227872588}
-  - component: {fileID: 1227872587}
   - component: {fileID: 1227872591}
   m_Layer: 5
   m_Name: Main
@@ -1044,19 +1029,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -80}
   m_SizeDelta: {x: 205, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1227872587
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1227872585}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aefb35f53933db040b4dbbac403a82fd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonActions
-  StartTime: 1
 --- !u!114 &1227872588
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1101,7 +1073,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1227872587}
+      - m_Target: {fileID: 1638485323}
         m_TargetAssemblyTypeName: ButtonActions, Assembly-CSharp
         m_MethodName: Startbutton
         m_Mode: 5
@@ -1272,7 +1244,6 @@ GameObject:
   - component: {fileID: 1262711158}
   - component: {fileID: 1262711157}
   - component: {fileID: 1262711156}
-  - component: {fileID: 1262711155}
   - component: {fileID: 1262711159}
   m_Layer: 5
   m_Name: Quit
@@ -1301,19 +1272,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -160}
   m_SizeDelta: {x: 205, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1262711155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1262711153}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aefb35f53933db040b4dbbac403a82fd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ButtonActions
-  StartTime: 1
 --- !u!114 &1262711156
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1358,7 +1316,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1262711155}
+      - m_Target: {fileID: 1638485323}
         m_TargetAssemblyTypeName: ButtonActions, Assembly-CSharp
         m_MethodName: Quit
         m_Mode: 1
@@ -1526,6 +1484,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1638485322}
+  - component: {fileID: 1638485323}
   m_Layer: 5
   m_Name: Buttons
   m_TagString: Untagged
@@ -1555,6 +1514,20 @@ RectTransform:
   m_AnchoredPosition: {x: -270, y: -70}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1638485323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1638485321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aefb35f53933db040b4dbbac403a82fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonActions
+  StartTime: 1
+  TransitionPrefab: {fileID: 3552834648194305038, guid: 54271583b7d721441ac7b961233dd714, type: 3}
 --- !u!1 &1882640365
 GameObject:
   m_ObjectHideFlags: 0

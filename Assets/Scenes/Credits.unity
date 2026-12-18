@@ -781,6 +781,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonActions
   StartTime: 1
+  TransitionPrefab: {fileID: 3552834648194305038, guid: 54271583b7d721441ac7b961233dd714, type: 3}
 --- !u!82 &609722031
 AudioSource:
   m_ObjectHideFlags: 0
