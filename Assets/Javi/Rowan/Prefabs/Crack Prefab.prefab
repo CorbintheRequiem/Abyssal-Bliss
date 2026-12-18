@@ -4848,6 +4848,7 @@ GameObject:
   - component: {fileID: 1989980819903916052}
   - component: {fileID: 2546898597191024426}
   - component: {fileID: 4702340154544187200}
+  - component: {fileID: 4412366112385802455}
   - component: {fileID: 4370545853216034653}
   m_Layer: 6
   m_Name: Crack Prefab
@@ -4976,6 +4977,18 @@ MonoBehaviour:
   sceneName: Packaging
   ds: {fileID: 0}
   sceneManager: {fileID: 0}
+--- !u!114 &4412366112385802455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 480237410222667394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c8dd764c76765f439193737d0770f4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PipeInfo
 --- !u!61 &4370545853216034653
 BoxCollider2D:
   m_ObjectHideFlags: 0

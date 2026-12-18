@@ -17,6 +17,19 @@ public class SceneLoader : MonoBehaviour
 
     public void LoadScene()
     {
+        if (gameObject.GetComponent<PipeInfo>() != null)
+        {
+            Debug.Log("hi");
+            for (int i = 0; i < ds.ZonePipes.Count; i++)
+            {
+                Debug.Log("Salve");
+                if (gameObject == ds.ZonePipes[i])
+                {
+                    Debug.Log("Ni Hao");
+                    ds.pipewie = i;
+                }
+            }
+        }
         if (sceneManager.interiorScene)
         {
             SceneManager.LoadScene(ds.savedScene);

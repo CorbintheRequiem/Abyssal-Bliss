@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1538244}
   - component: {fileID: 1538243}
+  - component: {fileID: 1538245}
   m_Layer: 0
   m_Name: DataSaver
   m_TagString: Untagged
@@ -153,6 +154,7 @@ MonoBehaviour:
   savedPosition: {x: 0, y: 0}
   ZonePipes: []
   ObjecivesList: []
+  pipeNumbers: 
 --- !u!4 &1538244
 Transform:
   m_ObjectHideFlags: 0
@@ -168,6 +170,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1538245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5e1cb4a70c200b488bb12c15cca7fb9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectiveGenerator
+  pipes: []
+  player: {fileID: 0}
+  stats: {fileID: 0}
+  ds: {fileID: 0}
+  maxObj: 0
+  generatedObjectives: 0
 --- !u!1 &29677389
 GameObject:
   m_ObjectHideFlags: 0

@@ -16,6 +16,7 @@ public class DataSaver : MonoBehaviour
     private GameObject crackList;
     public List<GameObject> ObjecivesList = new();
     public List<int> pipeNumbers = new();
+    public int pipewie;
     
     void Awake()
     {
