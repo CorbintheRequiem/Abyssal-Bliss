@@ -12,6 +12,7 @@ public class ObjectiveGenerator : MonoBehaviour
     public PlayerStats stats;
     public DataSaver ds;
     public float maxObj;
+    public bool generatedObjectives = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -23,20 +24,34 @@ public class ObjectiveGenerator : MonoBehaviour
 
     public void Generate()
     {
-       for (int i = 0; i < stats.objectives; i++)
-        {
-            int pipeNumber = Random.Range(0,ds.ZonePipes.Count);
-            ds.ObjecivesList.Add(ds.ZonePipes[pipeNumber]);
-        } 
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
         stats.objectives = Mathf.Floor(stats.days / 5);
         if (stats.objectives > maxObj)
         {
             stats.objectives = maxObj;
         }
+        else if (stats.days < 5)
+        {
+            stats.objectives = 2;
+        }
+        for (int i = 0; i < stats.objectives; i++)
+        {
+            int pipeNumber = Random.Range(0,ds.ZonePipes.Count-1);
+            ds.pipeNumbers.Add(pipeNumber);
+            for (int b = 0; b < ds.pipeNumbers.Count - 1; b++)
+            {
+                if (ds.pipeNumbers[^1] == ds.pipeNumbers[b])
+                {
+                    ds.pipeNumbers[^1]++;
+                }
+            }
+            ds.ObjecivesList.Add(ds.ZonePipes[ds.pipeNumbers[^1]]);
+        }
+        generatedObjectives = true;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
     }
 }
