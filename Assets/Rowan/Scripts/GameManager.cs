@@ -129,7 +129,7 @@ public class GameManager : MonoBehaviour
         }
         if (rp == 0)
         {
-            player.GetComponent<PlayerStats>().objectives--;
+
             SceneManager.LoadScene(player.GetComponent<SceneLoader>().sceneName);
             CompleteGame();
             Destroy(gameObject.transform.parent.gameObject);
