@@ -52,7 +52,7 @@ public class DataSaver : MonoBehaviour
         {
             for (int i = 0; i < pipeNumbers.Count; i++)
             {
-                ObjecivesList.Add(ZonePipes[i]);
+                ObjecivesList.Add(ZonePipes[pipeNumbers[i]]);
             }
         }
     }
@@ -69,6 +69,7 @@ public class DataSaver : MonoBehaviour
             {
                 for (int b = 0; b < pipeNumbers.Count; b++)
                 {
+
                     if (ZonePipes[i] != null && ZonePipes[i] == ZonePipes[pipeNumbers[b]])
                     {
                         ZonePipes[i].SetActive(true);

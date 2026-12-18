@@ -45,6 +45,7 @@ public class ObjectiveGenerator : MonoBehaviour
                 }
             }
             ds.ObjecivesList.Add(ds.ZonePipes[ds.pipeNumbers[^1]]);
+            //hji
         }
         generatedObjectives = true;
     }
