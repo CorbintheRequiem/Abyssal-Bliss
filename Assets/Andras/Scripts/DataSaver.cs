@@ -15,6 +15,7 @@ public class DataSaver : MonoBehaviour
     public List<GameObject> ZonePipes = new();
     private GameObject crackList;
     public List<GameObject> ObjecivesList = new();
+    public List<int> pipeNumbers = new();
     
     void Awake()
     {
@@ -33,6 +34,8 @@ public class DataSaver : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        ZonePipes.Clear();
+        ObjecivesList.Clear();
         player = GameObject.Find("Player");
         crackList = GameObject.Find("Cracks");
         if (crackList != null)
@@ -42,12 +45,39 @@ public class DataSaver : MonoBehaviour
                 ZonePipes.Add(child.gameObject);
             }
         }
-
+        if (gameObject.GetComponent<ObjectiveGenerator>().generatedObjectives == false)
+        {
+            gameObject.GetComponent<ObjectiveGenerator>().Generate();
+        } else
+        {
+            for (int i = 0; i < pipeNumbers.Count; i++)
+            {
+                ObjecivesList.Add(ZonePipes[pipeNumbers[i]]);
+            }
+        }
     }
 
     private void OnDisable()
     {
         SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+    void Update()
+    {
+        if (ZonePipes.Count > 0)
+        {
+            for (int i = 0; i < ZonePipes.Count; i++)
+            {
+                for (int b = 0; b < pipeNumbers.Count; b++)
+                {
+
+                    if (ZonePipes[i] != null && ZonePipes[i] == ZonePipes[pipeNumbers[b]])
+                    {
+                        ZonePipes[i].SetActive(true);
+                    }
+                }
+
+            }
+        }
     }
 
     public void SaveScene()

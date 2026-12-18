@@ -877,7 +877,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -28.049988, y: -9.2599945}
+  m_AnchoredPosition: {x: -28, y: -9.2599945}
   m_SizeDelta: {x: 12.1, y: 129.48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3416602175992968384
@@ -1399,7 +1399,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 29.24997, y: -9.2599945}
+  m_AnchoredPosition: {x: 29, y: -9.2599945}
   m_SizeDelta: {x: 12.1, y: 129.48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8542966335754536392
