@@ -152,6 +152,7 @@ MonoBehaviour:
   savedScene: 
   savedPosition: {x: 0, y: 0}
   ZonePipes: []
+  ObjecivesList: []
 --- !u!4 &1538244
 Transform:
   m_ObjectHideFlags: 0
@@ -6712,9 +6713,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 2446891176148395190, guid: cd84640ebcfd88c4aa769e3aa68286ba, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 105.3
+      objectReference: {fileID: 0}
     - target: {fileID: 3959496330578705702, guid: cd84640ebcfd88c4aa769e3aa68286ba, type: 3}
       propertyPath: m_Camera
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3959496330578705702, guid: cd84640ebcfd88c4aa769e3aa68286ba, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3959496330578705702, guid: cd84640ebcfd88c4aa769e3aa68286ba, type: 3}
       propertyPath: m_SortingOrder
