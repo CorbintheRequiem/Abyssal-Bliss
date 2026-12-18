@@ -144,12 +144,12 @@ TextureImporter:
       name: Garcia-Allen_B_WalkingSpritesheet_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 6
-        width: 78
-        height: 88
+        x: 0
+        y: 0
+        width: 100
+        height: 100
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -166,12 +166,12 @@ TextureImporter:
       name: Garcia-Allen_B_WalkingSpritesheet_1
       rect:
         serializedVersion: 2
-        x: 103
-        y: 2
-        width: 90
-        height: 92
+        x: 100
+        y: 0
+        width: 100
+        height: 100
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -188,12 +188,12 @@ TextureImporter:
       name: Garcia-Allen_B_WalkingSpritesheet_2
       rect:
         serializedVersion: 2
-        x: 211
-        y: 3
-        width: 78
-        height: 89
+        x: 200
+        y: 0
+        width: 100
+        height: 100
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -210,12 +210,12 @@ TextureImporter:
       name: Garcia-Allen_B_WalkingSpritesheet_3
       rect:
         serializedVersion: 2
-        x: 307
-        y: 30
-        width: 8
-        height: 8
+        x: 300
+        y: 0
+        width: 100
+        height: 100
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,55 +228,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Garcia-Allen_B_WalkingSpritesheet_4
-      rect:
-        serializedVersion: 2
-        x: 307
-        y: 13
-        width: 7
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2ca922279f413d8b0800000000000000
-      internalID: -5128732489050580286
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Garcia-Allen_B_WalkingSpritesheet_5
-      rect:
-        serializedVersion: 2
-        x: 313
-        y: 4
-        width: 84
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9dff62e2d5e3d0030800000000000000
-      internalID: 3462492258444967897
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: af70e028ec8c2844b99d2dd2b28c2b19
     internalID: 0
     vertices: []
     indices: 
@@ -284,14 +240,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Garcia-Allen_B_WalkingSpritesheet_0: 6708055118094288503
       Garcia-Allen_B_WalkingSpritesheet_1: -4886118485416847617
       Garcia-Allen_B_WalkingSpritesheet_2: -2191742297161612198
       Garcia-Allen_B_WalkingSpritesheet_3: -8722235863669038283
-      Garcia-Allen_B_WalkingSpritesheet_4: -5128732489050580286
-      Garcia-Allen_B_WalkingSpritesheet_5: 3462492258444967897
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

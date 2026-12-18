@@ -30,7 +30,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Inside Base.unity
     guid: 3fe088a4daa56c74f8b15c525abaa466
   - enabled: 1
-    path: Assets/Rowan/Scenes/Packaging.unity
+    path: Assets/Javi/Rowan/Scenes/Packaging.unity
     guid: ef7fa862ed31b3d4dbd4921b63ae59b8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
