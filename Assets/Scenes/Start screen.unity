@@ -1906,6 +1906,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonActions
   StartTime: 1
+  TransitionPrefab: {fileID: 3552834648194305038, guid: 54271583b7d721441ac7b961233dd714, type: 3}
 --- !u!1 &2102352387
 GameObject:
   m_ObjectHideFlags: 0
