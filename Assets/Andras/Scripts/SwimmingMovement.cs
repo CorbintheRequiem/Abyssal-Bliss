@@ -18,6 +18,8 @@ public class SwimmingMovement : MonoBehaviour
     [SerializeField] private float accelerationTime;
 
     [SerializeField] private float rotationSpeed;
+    public float leanAngle;
+    private Quaternion swimmingRotation;
     private float returnRotationSpeed = 180;
 
     void Awake()
@@ -45,15 +47,30 @@ public class SwimmingMovement : MonoBehaviour
     }
 
     //Rotates the player where they are moving, else rotates them back to normal rotation. 
+    //private void RotatePlayer()
+    //{
+    //    if (movement != Vector2.zero)
+    //    {
+    //        Quaternion targetRotation = Quaternion.LookRotation(transform.forward, smoothMovement);
+    //        Quaternion rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime);
+
+    //        rb2d.MoveRotation(rotation);
+    //    } else
+    //    {
+    //        transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, returnRotationSpeed * Time.deltaTime);
+    //    }
+    //}
+
     private void RotatePlayer()
     {
-        if (movement != Vector2.zero)
+        if (movement.x != 0f)
         {
-            Quaternion targetRotation = Quaternion.LookRotation(transform.forward, smoothMovement);
-            Quaternion rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime);
-
-            rb2d.MoveRotation(rotation);
-        } else
+            float lean = -Mathf.Sign(movement.x);
+            float directionLean = leanAngle * lean;
+            swimmingRotation = Quaternion.Euler(0f, 0f, directionLean);
+            transform.rotation = Quaternion.RotateTowards(transform.rotation, swimmingRotation, rotationSpeed * Time.deltaTime);
+        } 
+        else
         {
             transform.rotation = Quaternion.RotateTowards(transform.rotation, Quaternion.identity, returnRotationSpeed * Time.deltaTime);
         }
